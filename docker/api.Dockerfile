@@ -5,7 +5,7 @@ COPY apps/api/pyproject.toml ./
 COPY apps/api/src src
 RUN uv sync --no-dev --no-editable
 
-FROM python:3.13-slim-bookworm
+FROM python:3.15-slim-bookworm
 ENV PATH=/app/.venv/bin:$PATH PYTHONUNBUFFERED=1
 WORKDIR /app
 COPY --from=build /app/.venv .venv
