@@ -1,3 +1,4 @@
+# Major versions are upgraded by hand, because they often need changes in the code.
 version: 2
 updates:
   - package-ecosystem: npm
@@ -6,12 +7,27 @@ updates:
     groups:
       minor-and-patch:
         update-types: [minor, patch]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: uv
     directory: /apps/api
     schedule: { interval: monthly }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: monthly }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: docker
     directory: /docker
     schedule: { interval: monthly }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+      # A minor Python version can break packages, and both Python images must change together.
+      - dependency-name: python
+        update-types: ["version-update:semver-minor"]
