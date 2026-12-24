@@ -9,6 +9,8 @@
 ![MySQL](https://img.shields.io/badge/MySQL-8.0.16%2B-4479a1?logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-3.23%2B-0f80cc?logo=sqlite&logoColor=white)
 
+### [Canlı dene](https://schemapilot-one.vercel.app)
+
 [English](README.md) · **Türkçe**
 
 </div>
@@ -107,7 +109,10 @@ kullanılabilir ve animasyonlar azaltılmış hareket ayarına uyar.
 
 ## Başlarken
 
-Önce projeyi indirin:
+En hızlı yol [çevrimiçi sürümdür](https://schemapilot-one.vercel.app). Kurulum gerekmez, projeler tarayıcınızda kalır. Yapay zekâ asistanı orada
+kapalıdır.
+
+SchemaPilot'u kendi bilgisayarınızda çalıştırmak için önce projeyi indirin:
 
 ```sh
 git clone https://github.com/coderpsycho81/schemapilot.git

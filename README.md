@@ -9,6 +9,8 @@
 ![MySQL](https://img.shields.io/badge/MySQL-8.0.16%2B-4479a1?logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-3.23%2B-0f80cc?logo=sqlite&logoColor=white)
 
+### [Try it online](https://schemapilot-one.vercel.app)
+
 **English** · [Türkçe](README.tr.md)
 
 </div>
@@ -103,7 +105,10 @@ keyboard, and animations respect the reduced-motion setting.
 
 ## Getting started
 
-First, download the project:
+The quickest way is the [online version](https://schemapilot-one.vercel.app). It needs no installation, and projects stay in your browser. The AI
+assistant is off there.
+
+To run SchemaPilot on your own computer, download the project first:
 
 ```sh
 git clone https://github.com/coderpsycho81/schemapilot.git
