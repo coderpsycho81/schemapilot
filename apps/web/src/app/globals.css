@@ -1,0 +1,168 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/base.css" layer(base);
+
+:root {
+  color-scheme: dark;
+  --background: #0b0f17;
+  --foreground: #e6eaf2;
+  --card: #10151f;
+  --card-foreground: #e6eaf2;
+  --popover: #171d29;
+  --popover-foreground: #e6eaf2;
+  --primary: #8b9cff;
+  --primary-foreground: #0b0f17;
+  --muted: #161c28;
+  --muted-foreground: #97a3b8;
+  --accent: #1d2534;
+  --accent-foreground: #f2f5fa;
+  --border: #232c3c;
+  --ring: #8b9cff;
+  --canvas: #0d121b;
+  --canvas-grid: #2e394c;
+  --key: #e3b25c;
+  --route: #55627a;
+  --danger: #f0828c;
+  --syntax-type: #6cc5d9;
+  --syntax-text: #9ccf8f;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --background: #f3f5f9;
+  --foreground: #141a26;
+  --card: #ffffff;
+  --card-foreground: #141a26;
+  --popover: #ffffff;
+  --popover-foreground: #141a26;
+  --primary: #4350c4;
+  --primary-foreground: #ffffff;
+  --muted: #e9edf3;
+  --muted-foreground: #535f74;
+  --accent: #e6eaf2;
+  --accent-foreground: #141a26;
+  --border: #d5dce7;
+  --ring: #4350c4;
+  --canvas: #f8f9fc;
+  --canvas-grid: #c3ccda;
+  --key: #8a5a00;
+  --route: #8592a8;
+  --danger: #b3263a;
+  --syntax-type: #0b6b80;
+  --syntax-text: #2f6b1f;
+}
+
+@theme inline {
+  --font-sans: var(--font-plex-sans), system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-canvas: var(--canvas);
+  --color-key: var(--key);
+  --color-route: var(--route);
+  --color-danger: var(--danger);
+  --animate-popover: popover-in 140ms ease-out;
+  --animate-table: table-in 160ms ease-out;
+  --animate-step: step-in 200ms ease-out;
+  --animate-draw: draw-in 500ms ease-out both;
+}
+
+@keyframes popover-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes table-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+
+@keyframes step-in {
+  from {
+    opacity: 0;
+    transform: translateX(8px);
+  }
+}
+
+/* For SVG paths with pathLength="1". */
+@keyframes draw-in {
+  from {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes guide-pulse {
+  50% {
+    outline-color: color-mix(in srgb, var(--key) 30%, transparent);
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  [data-guided] {
+    outline: 2px solid var(--key);
+    outline-offset: 2px;
+    animation: guide-pulse 1.2s ease-in-out 4;
+  }
+
+  .react-flow {
+    --xy-background-color: var(--canvas);
+    --xy-background-pattern-color: var(--canvas-grid);
+    --xy-edge-stroke: var(--route);
+    --xy-selection-background-color: color-mix(in srgb, var(--primary) 12%, transparent);
+    --xy-selection-border: 1px solid var(--primary);
+  }
+
+  .react-flow__attribution {
+    background: transparent;
+  }
+
+  .react-flow__attribution a {
+    padding-inline: 6px;
+    color: var(--muted-foreground);
+  }
+}

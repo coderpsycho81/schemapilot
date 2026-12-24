@@ -1,0 +1,30 @@
+name: schemapilot
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: docker/web.Dockerfile
+    ports:
+      - "${SCHEMAPILOT_PORT:-3000}:3000"
+    environment:
+      # The assistant stays hidden while its service is not running.
+      SCHEMAPILOT_API_URL: http://api:8000
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+
+  # Started only with `docker compose --profile assistant up`. It is not reachable from outside.
+  api:
+    profiles: [assistant]
+    build:
+      context: .
+      dockerfile: docker/api.Dockerfile
+    environment:
+      SCHEMAPILOT_ASSISTANT_PROVIDER: ${SCHEMAPILOT_ASSISTANT_PROVIDER:-}
+      SCHEMAPILOT_ASSISTANT_MODEL: ${SCHEMAPILOT_ASSISTANT_MODEL:-}
+      SCHEMAPILOT_ASSISTANT_HOURLY_LIMIT: ${SCHEMAPILOT_ASSISTANT_HOURLY_LIMIT:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]

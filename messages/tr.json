@@ -1,0 +1,1152 @@
+{
+  "common": {
+    "productName": "SchemaPilot",
+    "homeLink": "SchemaPilot ana sayfası",
+    "skipToContent": "İçeriğe geç",
+    "cancel": "Vazgeç",
+    "close": "Kapat",
+    "loading": "Yükleniyor…",
+    "academy": "SchemaPilot Academy"
+  },
+  "footer": {
+    "presentedBy": "<author>coderpsycho</author> sunar",
+    "profilesLabel": "coderpsycho bağlantıları"
+  },
+  "preferences": {
+    "language": "Dil",
+    "languageLoadFailed": "Bu dil yüklenemedi. Bağlantınızı kontrol edip yeniden deneyin.",
+    "switchToLight": "Açık temaya geç",
+    "switchToDark": "Koyu temaya geç"
+  },
+  "landing": {
+    "title": "SchemaPilot: görsel veritabanı tasarımı",
+    "description": "Veritabanlarını görsel olarak tasarlamak için Türkçe ve İngilizce açık kaynaklı bir araç.",
+    "headline": "Veritabanınızı çizin. Bağlantıları görün.",
+    "intro": "SchemaPilot, SQL bilseniz de bilmeseniz de tabloları ve aralarındaki ilişkileri tasarlayabileceğiniz açık kaynaklı bir çalışma alanıdır.",
+    "pathsLabel": "Nasıl başlayacağınızı seçin",
+    "design": {
+      "title": "Tasarlamaya başla",
+      "description": "Doğrudan çalışma alanına geçin. Hesap gerekmez."
+    },
+    "learn": {
+      "title": "Öğrenmeye başla",
+      "description": "Veritabanlarıyla yeni tanışanlar için rehberli dersler.",
+      "status": "{total} dersten {completed} tanesi bitti"
+    },
+    "status": "Ücretsiz ve açık kaynaklı. Hesap gerekmez: Projeleriniz bu tarayıcıda kalır.",
+    "previewLabel": "Örnek diyagram: Her sipariş bir müşteriye aittir ve her sipariş birden çok sipariş kalemi içerir.",
+    "projectsLink": "Projeler"
+  },
+  "editor": {
+    "title": "{name} | SchemaPilot",
+    "workspaceLabel": "Veritabanı çalışma alanı",
+    "viewsLabel": "Çalışma alanı görünümleri",
+    "panels": {
+      "tables": "Tablolar",
+      "diagram": "Diyagram",
+      "inspector": "Özellikler",
+      "sql": "SQL",
+      "check": "Şema denetimi"
+    },
+    "toggles": {
+      "label": "Paneller",
+      "tables": "Tablolar panelini aç veya kapat",
+      "inspector": "Özellikler panelini aç veya kapat",
+      "sql": "SQL panelini aç veya kapat"
+    },
+    "resize": {
+      "tables": "Tablolar panelini yeniden boyutlandır",
+      "inspector": "Özellikler panelini yeniden boyutlandır",
+      "sql": "SQL panelini yeniden boyutlandır"
+    },
+    "empty": {
+      "tables": {
+        "title": "Henüz tablo yok",
+        "description": "Tasarımınızdaki tablolar burada listelenir."
+      },
+      "diagram": {
+        "title": "Diyagramınız boş",
+        "description": "Her tablo müşteriler veya siparişler gibi tek bir tür kaydı tutar. Başlamak için ilk tablonuzu ekleyin."
+      },
+      "inspector": {
+        "title": "Seçili öğe yok",
+        "description": "Düzenlemek için bir tablo veya ilişki seçin."
+      }
+    },
+    "allProjects": "Tüm projeler",
+    "projectName": "Proje adı",
+    "undo": "Geri al",
+    "redo": "Yinele",
+    "save": {
+      "saved": "Kaydedildi",
+      "saving": "Kaydediliyor…"
+    },
+    "conflict": {
+      "message": "Bu proje başka bir sekmede değiştirildi. Buradaki son değişiklikleriniz kaydedilmedi.",
+      "reload": "Diğer sürümü yükle",
+      "copy": "Benimkini kopya olarak kaydet"
+    },
+    "newTableName": "yeni_tablo",
+    "newColumnName": "yeni_sutun",
+    "addTable": "Tablo ekle",
+    "addRelationship": "İlişki ekle",
+    "searchTables": "Tablolarda ara",
+    "noMatches": "Aramanızla eşleşen tablo yok.",
+    "hasIssues": "Düzeltme gerekiyor",
+    "back": "Geri",
+    "editSelection": "Düzenle: {name}",
+    "canvas": {
+      "zoomIn": "Yakınlaştır",
+      "zoomOut": "Uzaklaştır",
+      "fit": "Diyagramı ekrana sığdır",
+      "arrange": "Tabloları otomatik yerleştir",
+      "controls": "Tuval denetimleri",
+      "tableLabel": "{name} tablosu",
+      "relationshipLabel": "{parent} ile {child} arasındaki ilişki",
+      "connect": "İlişki kurmak için başka bir tabloya sürükleyin",
+      "tableHelp": "Seçmek için Enter veya Boşluk tuşuna basın. Tabloyu ok tuşlarıyla taşıyın, Delete tuşuyla silin.",
+      "relationshipHelp": "Seçmek için Enter veya Boşluk tuşuna basın. İlişkiyi silmek için Delete tuşuna basın.",
+      "moved": "Tablo taşındı: x {x}, y {y}"
+    },
+    "saveFailed": "Kaydedilemedi. Sonraki değişikliğinizde yeniden denenecek.",
+    "export": {
+      "label": "İçe ve dışa aktar",
+      "json": "Proje dosyası (JSON)",
+      "sql": "{dialect} için SQL",
+      "blocked": "Önce SQL panelindeki sorunları giderin",
+      "import": "Tablo içe aktar…",
+      "png": "Görsel (PNG)",
+      "svg": "Vektör görsel (SVG)",
+      "pdf": "PDF belgesi",
+      "working": "Dosya hazırlanıyor…",
+      "failedTitle": "Dışa aktarılamadı",
+      "failedDescription": "Dosya oluşturulamadı. Bağlantınızı kontrol edip yeniden deneyin veya başka bir biçim seçin."
+    },
+    "addFromTemplate": "Şablondan ekle",
+    "templates": {
+      "users": "Kullanıcılar",
+      "products": "Ürünler",
+      "categories": "Kategoriler",
+      "orders": "Siparişler",
+      "posts": "Yazılar",
+      "events": "Etkinlikler"
+    },
+    "bottomTabs": "Alt panel"
+  },
+  "errors": {
+    "notFound": {
+      "title": "Sayfa bulunamadı",
+      "description": "Adres yanlış yazılmış veya sayfa taşınmış olabilir.",
+      "action": "Ana sayfaya git"
+    },
+    "unexpected": {
+      "title": "Bir sorun oluştu",
+      "description": "Bu sayfa görüntülenemedi. Yeniden denemek sorunu çözebilir.",
+      "action": "Yeniden dene"
+    }
+  },
+  "projects": {
+    "title": "Projeler | SchemaPilot",
+    "heading": "Projeler",
+    "storageNote": "Projeler bu cihazda, bu tarayıcıda saklanır.",
+    "create": "Yeni proje",
+    "untitled": "Adsız proje",
+    "example": "Örnek proje aç",
+    "exampleName": "Çevrimiçi mağaza",
+    "copyName": "{name} kopyası",
+    "tableCount": "{count, plural, =0 {Tablo yok} one {# tablo} other {# tablo}}",
+    "updated": "Düzenlendi: {date}",
+    "actions": "{name} için işlemler",
+    "rename": "Yeniden adlandır",
+    "duplicate": "Çoğalt",
+    "delete": "Sil",
+    "nameLabel": "Proje adı",
+    "renameTitle": "Projeyi yeniden adlandır",
+    "renameAction": "Adı kaydet",
+    "deleteTitle": "“{name}” silinsin mi?",
+    "deleteDescription": "Proje ve tabloları bu tarayıcıdan kaldırılacak. Bu işlem geri alınamaz.",
+    "deleteAction": "Projeyi sil",
+    "empty": {
+      "title": "Henüz proje yok",
+      "description": "İlk veritabanınızı tasarlamaya başlamak için bir proje oluşturun."
+    },
+    "storageError": "Tarayıcınızın depolama alanı kullanılamadı. Gizli pencereler ve katı gizlilik ayarları bunu engelleyebilir.",
+    "missing": {
+      "title": "Proje bulunamadı",
+      "description": "Silinmiş veya başka bir tarayıcıda oluşturulmuş olabilir.",
+      "action": "Tüm projeleri gör"
+    },
+    "unreadable": {
+      "title": "Bu proje açılamıyor",
+      "description": "Kayıtlı verileri bozulmuş veya SchemaPilot'un daha yeni bir sürümüyle oluşturulmuş.",
+      "action": "Tüm projeleri gör"
+    },
+    "import": "İçe aktar"
+  },
+  "inspector": {
+    "tableName": "Tablo adı",
+    "description": "Açıklama",
+    "columns": "Sütunlar",
+    "addColumn": "Sütun ekle",
+    "deleteTable": "Tabloyu sil",
+    "selectedTables": "{count, plural, one {# tablo seçildi} other {# tablo seçildi}}",
+    "deleteTables": "Seçili tabloları sil",
+    "column": {
+      "name": "Sütun adı",
+      "type": "Veri türü",
+      "settings": "{name} ayarları",
+      "setPrimaryKey": "{name} sütununu birincil anahtar yap",
+      "unsetPrimaryKey": "{name} sütununu birincil anahtardan çıkar",
+      "primaryKeyHint": "Birincil anahtar her satırı tanımlar",
+      "length": "Uzunluk",
+      "precision": "Toplam basamak",
+      "scale": "Ondalık basamak",
+      "nullable": "Boş olabilir (NULL)",
+      "unique": "Her değer farklı olmalı (UNIQUE)",
+      "autoIncrement": "Satırları otomatik numaralandır",
+      "default": "Varsayılan değer",
+      "defaultNone": "Yok",
+      "defaultLiteral": "Sabit değer",
+      "defaultNow": "Geçerli tarih ve saat",
+      "defaultUuid": "Rastgele UUID",
+      "defaultExpression": "SQL ifadesi",
+      "defaultLiteralValue": "Sabit değer",
+      "defaultExpressionValue": "SQL ifadesi",
+      "references": "Başvurduğu sütun",
+      "referencesNone": "Başka tablo yok",
+      "typeFollows": "Tür, başvurulan sütundan alınır.",
+      "compositeReference": "Birden çok sütun kullanan bir ilişkinin parçası.",
+      "moveUp": "Yukarı taşı",
+      "moveDown": "Aşağı taşı",
+      "delete": "Sütunu sil",
+      "enumValues": "İzin verilen değerler, her satıra bir tane",
+      "exactType": "{dialect} için kesin tür",
+      "exactTypeHint": "Gösterilen türü kullanmak için boş bırakın."
+    },
+    "sets": {
+      "uniques": "Benzersiz birleşimler",
+      "uniquesHint": "İki satır, bu sütunların tümünde aynı değerlere sahip olamaz.",
+      "addUnique": "Benzersiz birleşim ekle",
+      "removeUnique": "Benzersiz birleşimi kaldır",
+      "indexes": "Dizinler",
+      "indexesHint": "Dizin, bu sütunlarda aramayı hızlandırır.",
+      "addIndex": "Dizin ekle",
+      "removeIndex": "Dizini kaldır",
+      "choose": "Sütunlar (sırasıyla)"
+    },
+    "relationships": "İlişkiler",
+    "noRelationships": "Bu tablo başka bir tabloya bağlı değil.",
+    "relationship": {
+      "heading": "İlişki",
+      "kind": "İlişki türü",
+      "onDelete": "{parent} tablosunda bir satır silindiğinde",
+      "onUpdate": "{parent} tablosunda bir anahtar değiştiğinde",
+      "actions": {
+        "noAction": "{child} satırları kullanıyorsa reddet",
+        "restrict": "{child} satırları kullanıyorsa hemen reddet",
+        "cascade": "Aynı değişikliği {child} satırlarına uygula",
+        "setNull": "{child} içindeki başvuruyu boşalt"
+      },
+      "delete": "İlişkiyi sil",
+      "deleteHint": "Sütunlar tabloda kalır.",
+      "keyedHint": "Yabancı anahtar aynı zamanda birincil anahtar olduğundan her satır yalnızca bir kez yer alabilir.",
+      "junctionHint": "Bu tabloları {junction} bağlıyor. Kendine ait sütunları olduğundan ilişki türü değiştirilemez.",
+      "setNullHint": "Başvurunun boşaltılabilmesi için sütunun boş olabilmesi gerekir.",
+      "deleteJunctionHint": "Yalnızca bu tabloları bağladığı için {junction} da silinir."
+    },
+    "checks": {
+      "title": "Kurallar",
+      "hint": "CHECK kuralı her satırda doğru olmalıdır, örneğin price >= 0. Bir sütunun adını değiştirirseniz kurallarını da güncelleyin.",
+      "add": "Kural ekle",
+      "remove": "Kuralı kaldır",
+      "label": "Kural (CHECK)"
+    },
+    "keyLegend": "birincil anahtarı gösterir"
+  },
+  "relationship": {
+    "title": "İlişki ekle",
+    "description": "Bir tablodaki satırların diğerindeki satırlara başvurabilmesi için iki tabloyu bağlayın.",
+    "parent": "Birinci tablo",
+    "child": "İkinci tablo",
+    "choose": "Bir tablo seçin",
+    "cardinality": "Aralarında nasıl bir ilişki var?",
+    "create": "İlişkiyi oluştur",
+    "oneToOne": {
+      "name": "Bire bir",
+      "sentence": "Her {parent} satırının en fazla bir {child} satırı olur."
+    },
+    "oneToMany": {
+      "name": "Bire çok",
+      "sentence": "Her {parent} satırının birden çok {child} satırı olabilir."
+    },
+    "manyToMany": {
+      "name": "Çoka çok",
+      "sentence": "{parent} ve {child} satırları istenen her şekilde eşleştirilebilir."
+    },
+    "addsColumns": "{child} tablosuna şu sütunlar eklenir: {columns}.",
+    "addsTable": "İkisini bağlayan {table} adlı bir tablo eklenir.",
+    "missingKey": "Diğer tabloların başvurabilmesi için {table} tablosunun birincil anahtarı olmalı.",
+    "needTables": "Önce bir tablo ekleyin."
+  },
+  "issues": {
+    "heading": "Düzeltme gerekiyor",
+    "tableNameMissing": "Bu tabloya bir ad verin.",
+    "tableNameTooLong": "Tablo adı çok uzun. Veritabanları en fazla 63 bayta izin verir.",
+    "tableNameDuplicate": "Aynı ada sahip başka bir tablo var.",
+    "tableWithoutColumns": "En az bir sütun ekleyin.",
+    "columnNameMissing": "Adı olmayan bir sütun var.",
+    "columnNameTooLong": "“{column}” sütununun adı çok uzun. Veritabanları en fazla 63 bayta izin verir.",
+    "columnNameDuplicate": "Birden çok sütunun adı “{column}”.",
+    "foreignKeyTargetNotUnique": "{target} ile ilişki, artık birincil anahtar veya benzersiz olmayan sütunlara başvuruyor.",
+    "foreignKeyTypeMismatch": "{target} ile ilişki, farklı türdeki sütunları birleştiriyor.",
+    "setNullOnRequiredColumn": "{target} ile ilişki, boş olamayan bir sütunu boşaltıyor.",
+    "tableNameInvalid": "Tablo adında kullanılamayan bir karakter var.",
+    "columnNameInvalid": "“{column}” sütununun adında kullanılamayan bir karakter var.",
+    "enumWithoutValues": "“{column}” için izin verilen en az bir değer gerekir.",
+    "enumValueInvalid": "“{column}” için izin verilen bir değer boş veya çok uzun. Sınır 63 bayttır.",
+    "enumValueDuplicate": "“{column}” için izin verilen bir değer iki kez yazılmış.",
+    "nativeTypeInvalid": "“{column}” için yazılan kesin tür geçerli bir tür adı değil.",
+    "defaultInvalid": "“{column}” sütununun varsayılan değeri türüne uymuyor.",
+    "defaultExpressionInvalid": "“{column}” sütununun varsayılan ifadesi boş veya eksik ya da birden fazla ifade içeriyor.",
+    "checkInvalid": "Bir kural boş veya eksik ya da birden fazla ifade içeriyor.",
+    "sqliteTableNameReserved": "SQLite, sqlite_ ile başlayan adları kendisi için ayırır.",
+    "postgresqlColumnNameReserved": "PostgreSQL “{column}” adını her tabloda zaten kullanır.",
+    "mysqlTableNameUnsupported": "MySQL tablo adında emojiye veya sonda boşluğa izin vermez.",
+    "mysqlColumnNameUnsupported": "MySQL “{column}” sütun adında emojiye veya sonda boşluğa izin vermez.",
+    "mysqlKeyNeedsLength": "Türünün sabit bir uzunluğu olmadığı için MySQL “{column}” sütununu bir anahtarda veya dizinde kullanamaz. Bunun yerine VARCHAR kullanın.",
+    "mysqlKeyTooLong": "Bir anahtar veya dizin MySQL için çok uzun. Sınır toplam 768 karakterdir.",
+    "mysqlRowTooLarge": "Sütunlar tek bir MySQL satırı için çok uzun. Kısaltın veya TEXT kullanın.",
+    "mysqlCheckOnForeignKey": "MySQL, bir ilişkinin değiştirebileceği sütunda kurala izin vermez.",
+    "mysqlDescriptionTooLong": "Bir açıklama MySQL için çok uzun. Sınır sütunlarda 1.024, tablolarda 2.048 karakterdir."
+  },
+  "sql": {
+    "dialect": "Veritabanı",
+    "edit": "SQL olarak düzenle",
+    "copy": "SQL'i kopyala",
+    "copied": "Kopyalandı",
+    "copyFailed": "Kopyalanamadı. Metni seçip kendiniz kopyalayın.",
+    "download": "SQL'i indir",
+    "code": "Oluşturulan SQL",
+    "empty": {
+      "title": "Henüz SQL yok",
+      "description": "Bir tablo eklediğinizde onu oluşturan SQL burada görünür."
+    },
+    "blocked": {
+      "title": "{count, plural, one {Önce giderilmesi gereken # sorun var} other {Önce giderilmesi gereken # sorun var}}",
+      "description": "{dialect} bu tasarımı kabul etmez. Tablosuna gitmek için bir sorun seçin."
+    },
+    "notesTitle": "{count, plural, one {{dialect} hakkında bilmeniz gereken # nokta} other {{dialect} hakkında bilmeniz gereken # nokta}}",
+    "notes": {
+      "mysqlTimestampRange": "TIMESTAMP yalnızca 1970 ile 2038 arasındaki tarihleri saklar.",
+      "mysqlLongVarchar": "Bu uzunlukta VARCHAR bir satıra sığmaz. Bunun yerine MEDIUMTEXT kullanılır ve uzunluk denetlenmez.",
+      "sqliteLengthNotEnforced": "Metinler belirlediğiniz uzunluğu aşabilir.",
+      "sqliteDecimalInexact": "Ondalık sayılar yaklaşık değer olarak saklanabilir. Para için INTEGER sütununda kuruş tutmayı düşünün.",
+      "sqliteStoredAsText": "Düz metin olarak saklanır, bu yüzden biçimi denetlenmez.",
+      "sqliteForeignKeysOff": "İlişkiler yalnızca her bağlantıda PRAGMA foreign_keys = ON çalıştırıldıktan sonra denetlenir."
+    }
+  },
+  "mode": {
+    "label": "Mod",
+    "explain": "Açıkla: {term}",
+    "beginner": {
+      "name": "Başlangıç",
+      "description": "Başlangıç modu temel ayarları gösterir ve açıklar.",
+      "change": "Tüm ayarları göster"
+    },
+    "advanced": {
+      "name": "Gelişmiş",
+      "description": "Gelişmiş mod tüm ayarları gösterir.",
+      "change": "Yalnızca temel ayarları göster"
+    }
+  },
+  "terms": {
+    "table": {
+      "name": "Tablo",
+      "body": "Tablo, müşteriler gibi tek bir tür kaydı tutar. Satırları ve sütunları olan bir çizelge gibidir."
+    },
+    "column": {
+      "name": "Sütun",
+      "body": "Sütun, e-posta adresi gibi her satırda bulunan tek bir bilgidir."
+    },
+    "primaryKey": {
+      "name": "Birincil anahtar",
+      "body": "Her satırı tanımlayan değerdir. Hiç boş kalmaz ve tekrarlanmaz. Böylece diğer tablolar ona başvurabilir."
+    },
+    "foreignKey": {
+      "name": "Yabancı anahtar",
+      "body": "Başka bir tablodaki satırın anahtarını tutan sütundur. Bir sipariş, hangi müşteriye ait olduğunu böyle belirtir."
+    },
+    "relationship": {
+      "name": "İlişki",
+      "body": "İki tablo arasındaki bağlantıdır. Veritabanı, bu sayede var olmayan satırlara yapılan başvuruları reddeder."
+    },
+    "nullable": {
+      "name": "Boş değerler (NULL)",
+      "body": "NULL, değerin bilinmediği anlamına gelir. Her satırda bulunması gereken bilgiler için bunu kapalı bırakın."
+    },
+    "unique": {
+      "name": "Benzersiz değerler",
+      "body": "Veritabanı, başka bir satırda bulunan değeri kabul etmez. E-posta adresleri ve kullanıcı adları için uygundur."
+    },
+    "autoIncrement": {
+      "name": "Otomatik numaralandırma",
+      "body": "Veritabanı her yeni satıra sıradaki numarayı verir. Numarayı sizin seçmeniz gerekmez."
+    },
+    "default": {
+      "name": "Varsayılan değer",
+      "body": "Değer verilmediğinde yeni satırın aldığı değerdir, örneğin bugünün tarihi."
+    },
+    "index": {
+      "name": "Dizin",
+      "body": "Bir kitabın dizini gibi, her şeyi okumadan satırları bulur. Her dizin, kaydetmeyi biraz yavaşlatır."
+    }
+  },
+  "types": {
+    "smallint": "−32.768 ile 32.767 arasındaki tam sayılar",
+    "integer": "yaklaşık 2 milyara kadar tam sayılar",
+    "bigint": "çok büyük tam sayılar; genellikle anahtarlar için kullanılır",
+    "decimal": "fiyat gibi ondalık basamaklı kesin sayılar",
+    "real": "ölçüm değerleri gibi yaklaşık sayılar",
+    "double": "daha hassas yaklaşık sayılar",
+    "boolean": "evet veya hayır; true ya da false olarak saklanır",
+    "varchar": "ad gibi, en fazla uzunluğu belli kısa metinler",
+    "char": "ülke kodu gibi uzunluğu hep aynı olan metinler",
+    "text": "açıklama gibi her uzunlukta metin",
+    "enum": "belirlediğiniz listeden tek bir değer",
+    "date": "saat içermeyen bir gün",
+    "time": "tarih içermeyen bir saat",
+    "timestamp": "tarih ve saat",
+    "timestamptz": "saat diliminden bağımsız kesin bir an",
+    "uuid": "uzun ve rastgele bir kimlik",
+    "json": "sabit sütunları olmayan yapılandırılmış veri",
+    "binary": "küçük bir dosya gibi ham veri"
+  },
+  "academy": {
+    "title": "Academy | SchemaPilot",
+    "lessonTitle": "{lesson} | SchemaPilot Academy",
+    "heading": "SchemaPilot Academy",
+    "intro": "Veritabanlarının nasıl çalıştığını onları kurarak öğrenin. Gerçek düzenleyicide on kısa ders sizi bekliyor. Deneyim gerekmez.",
+    "progress": "{total} dersten {completed} tanesi bitti",
+    "storageNote": "İlerlemeniz bu tarayıcıda saklanır. Dersleri istediğiniz sırayla izleyebilirsiniz.",
+    "start": "Öğrenmeye başla",
+    "resume": "Öğrenmeye devam et",
+    "allDone": "Tüm dersleri bitirdiniz. İstediğinizi tekrarlayabilir veya kendi tasarımınıza başlayabilirsiniz.",
+    "design": "Tasarlamaya başla",
+    "state": {
+      "completed": "Bitti",
+      "inProgress": "Devam ediyor"
+    },
+    "lessonNumber": "Ders {number} / {total}",
+    "stepNumber": "Adım {number} / {total}",
+    "coach": "Ders yönergeleri",
+    "leave": "Tüm derslere dön",
+    "restart": "Dersi baştan başlat",
+    "minimize": "Yönergeleri gizle",
+    "expand": "Yönergeleri göster",
+    "back": "Geri",
+    "next": "İleri",
+    "finish": "Dersi bitir",
+    "hint": "İpucu göster",
+    "solve": "Benim için yap",
+    "example": "Bana bir örnek göster",
+    "exampleNote": "Örnek, tasarımınızın yerine geçer. Geri alırsanız kendi tasarımınız döner.",
+    "taskLabel": "Sıra sizde",
+    "questionLabel": "Hızlı kontrol (isteğe bağlı)",
+    "doneLabel": "Tebrikler.",
+    "correct": "Doğru.",
+    "incorrect": "Tam değil. Başka bir yanıt deneyin.",
+    "goalDone": "Tamam:",
+    "goalOpen": "Yapılacak:",
+    "completed": {
+      "title": "Ders tamamlandı",
+      "body": "“{lesson}” dersini bitirdiniz.",
+      "next": "Sıradaki: {lesson}",
+      "all": "Tüm dersleri bitirdiniz. Artık kendi veritabanlarınızı tasarlayabilirsiniz.",
+      "keep": "Proje olarak sakla",
+      "keepFailed": "Proje kaydedilemedi. Tarayıcınız depolamayı engelliyor olabilir.",
+      "projectName": "İlk veritabanım"
+    },
+    "goals": {
+      "tables": "En az üç tablo",
+      "names": "Her tablo ve sütunun kendi adı var",
+      "keys": "Her tablonun birincil anahtarı var",
+      "columns": "Her tabloda anahtar dışında en az bir sütun var",
+      "relationships": "En az iki ilişki",
+      "noProblems": "Düzeltilmesi gereken bir şey yok"
+    },
+    "lessons": {
+      "databases": {
+        "title": "Veritabanı nedir?",
+        "summary": "Listeler neden yetersiz kalır ve veritabanı neyi daha iyi yapar?"
+      },
+      "tables": {
+        "title": "Tablolar, satırlar ve sütunlar",
+        "summary": "Diğer her şey için bilmeniz gereken üç kavram."
+      },
+      "first-table": {
+        "title": "İlk tablonuz",
+        "summary": "Bir tablo oluşturun ve neleri tutacağına karar verin."
+      },
+      "data-types": {
+        "title": "Veri türleri",
+        "summary": "Her sütuna ne tür bir değer geleceğini veritabanına bildirin."
+      },
+      "primary-keys": {
+        "title": "Birincil anahtarlar",
+        "summary": "Aynı görünen iki satırı bile birbirinden ayırın."
+      },
+      "foreign-keys": {
+        "title": "Yabancı anahtarlar",
+        "summary": "Satırların birbirine başvurabilmesi için tabloları bağlayın."
+      },
+      "relationships": {
+        "title": "Üç ilişki türü",
+        "summary": "Bire bir, bire çok ve çoka çok."
+      },
+      "sql": {
+        "title": "Diyagramdan SQL'e",
+        "summary": "Tasarımınızın veritabanı için nasıl komutlara dönüştüğünü görün."
+      },
+      "constraints": {
+        "title": "Kısıtlamalar ve dizinler",
+        "summary": "Hatalı verileri engelleyin ve satırları hızla bulun."
+      },
+      "project": {
+        "title": "Gerçek bir proje kurun",
+        "summary": "Küçük bir veritabanını kendiniz tasarlayın ve saklayın."
+      }
+    },
+    "readings": {
+      "whatIsDatabase": {
+        "title": "Birbiriyle ilgili bilgilerin yeri",
+        "body": "Veritabanı, bilgileri doğru ve kolay bulunur biçimde saklar. Mağazalar, bankalar ve oyunlar veritabanı kullanır. Diyagramda üyeleri, kitapları ve ödünç kayıtları olan küçük bir kütüphane görüyorsunuz."
+      },
+      "oneList": {
+        "title": "Neden tek bir uzun liste değil?",
+        "body": "Tek bir listede aynı bilgiler defalarca yazılır. Ada e-posta adresini değiştirirse her kopyanın da değişmesi gerekir. Veritabanı her bilgiyi bir kez yazar ve parçaları birbirine bağlar."
+      },
+      "rowsAndColumns": {
+        "title": "Tablo bir ızgaradır",
+        "body": "Her satır tek bir şeydir, burada bir kullanıcı. Her sütun, tüm kullanıcılarda bulunan tek bir bilgidir. İkisinin kesiştiği yerde tek bir değer vardır. Görmek için bir parça seçin."
+      },
+      "oneKindOfThing": {
+        "title": "Bir tablo, tek bir tür kayıt",
+        "body": "Bir tabloyu planlarken neyi takip etmek istediğinizi sorun. Bir kitapçının kitapları, müşterileri ve siparişleri olabilir. Bunların her biri ayrı bir tablodur. Şimdi kitaplar için bir tablo oluşturacaksınız."
+      },
+      "whyTypes": {
+        "title": "Her sütunun bir türü vardır",
+        "body": "Tür, sütuna hangi değerlerin uygun olduğunu belirtir. Fiyat sütununa sözcük yazılmasını önler; sayıların toplanmasını ve tarihlerin doğru sıralanmasını sağlar. Örnekleri görmek için bir tür seçin."
+      },
+      "sameName": {
+        "title": "Hangi Deniz?",
+        "body": "İki üyenin adı aynı olabilir, hatta aynı gün üye olmuş olabilirler. Birincil anahtar her satıra kendine ait bir değer verir. Böylece hiç karışıklık olmaz."
+      },
+      "linkedRows": {
+        "title": "Başka bir satırı göstermek",
+        "body": "Sipariş, müşterinin bilgilerini yinelemez. Yalnızca müşterinin anahtarını <c>customer_id</c> sütununda saklar. Bu sütun bir yabancı anahtardır. Siparişlerini görmek için bir müşteri seçin."
+      },
+      "threeKinds": {
+        "title": "Her iki tarafta kaç tane var?",
+        "body": "İlişkiler, kaç satırın birbirine bağlanabildiğine göre ayrılır. Soruyu iki yönde de sorun: Bir kullanıcının kaç yazısı olabilir? Bir yazının kaç kullanıcısı olabilir?"
+      },
+      "whatIsSql": {
+        "title": "SQL, veritabanıyla konuşma dilidir",
+        "body": "Veritabanları diyagramlardan anlamaz. Kısa komutlardan oluşan SQL dilini anlar. SchemaPilot bunu sizin için yazar. Anlamını görmek için bir satır seçin."
+      },
+      "rulesForData": {
+        "title": "Hiç durmayan kurallar",
+        "body": "Kısıtlama, veritabanının her kayıtta denetlediği bir kuraldır. Kurala uymayan veri reddedilir. Bu tabloda <c>email</c> sütununun henüz bir kuralı yok."
+      },
+      "fasterSearch": {
+        "title": "Birçok satır arasında birini bulmak",
+        "body": "Yardım olmadan veritabanı bir soyadını bulmak için her satırı okur. Dizin, bir kitabın dizini gibi doğru yeri gösteren sıralı bir listedir. İki aramayı da deneyin."
+      },
+      "planProject": {
+        "title": "Şimdi sıra sizin tasarımınızda",
+        "body": "Bildiğiniz bir konu seçin: bir spor salonu, yemek tarifleri, bir futbol ligi. İçindeki kayıt türlerini sıralayın. Bunlar tablolarınız olacak. Sonra aralarındaki bağlantıları düşünün."
+      }
+    },
+    "tasks": {
+      "openBooks": {
+        "title": "books tablosunu açın",
+        "body": "Bu gerçek düzenleyicidir ve burada hiçbir şeyi bozamazsınız. <c>books</c> (kitaplar) adlı tabloyu seçin.",
+        "hint": "Diyagramda veya tablo listesinde <c>books</c> üzerine tıklayın.",
+        "done": "Özellikler panelinde kütüphanenin her kitap için neleri tuttuğunu görüyorsunuz."
+      },
+      "openUsers": {
+        "title": "Bir tablonun içine bakın",
+        "body": "<c>users</c> (hesabı olan kişiler) tablosunu seçin. Diyagram satırları değil sütunları gösterir, çünkü verinin biçimini tasarlıyorsunuz.",
+        "hint": "Diyagramda veya tablo listesinde <c>users</c> üzerine tıklayın.",
+        "done": "Özellikler panelindeki her satır bir sütundur."
+      },
+      "addCity": {
+        "title": "Bir bilgi daha tutun",
+        "body": "Kullanıcıların nerede yaşadığını da bilmek istiyoruz. Bir sütun ekleyin ve adını <c>city</c> (şehir) yapın.",
+        "hint": "<c>users</c> seçiliyken “Sütun ekle” düğmesini seçin ve bir ad yazın.",
+        "done": "Artık her kullanıcı için şehir bilgisine yer var."
+      },
+      "createTable": {
+        "title": "Bir tablo oluşturun",
+        "body": "İlk tablonuzu ekleyin.",
+        "hint": "“Tablo ekle” düğmesini seçin.",
+        "done": "Tabloda şimdiden bir <c>id</c> sütunu var. Ne işe yaradığını sonraki bir derste öğreneceksiniz."
+      },
+      "nameTable": {
+        "title": "Ona bir ad verin",
+        "body": "İyi bir ad, satırların ne olduğunu söyler. Tablonuza <c>books</c> (kitaplar) adını verin. Küçük harf ve alt çizgi yaygındır, çünkü her veritabanında aynı şekilde çalışır.",
+        "hint": "Tabloyu seçin, ardından özellikler panelinde “Tablo adı” alanını değiştirin.",
+        "done": "Diyagramı gören herkes artık içinde ne olduğunu biliyor."
+      },
+      "addDetails": {
+        "title": "Neleri tutacağınıza karar verin",
+        "body": "Her kitap hakkında ne bilmek istiyorsunuz? Örneğin <c>title</c> (başlık) ve <c>author</c> (yazar) olmak üzere iki sütun ekleyin.",
+        "hint": "“Sütun ekle” düğmesini iki kez seçin ve her sütuna bir ad verin.",
+        "done": "İlk tablonuzu tasarladınız."
+      },
+      "wholeNumber": {
+        "title": "Bir tam sayı",
+        "body": "<c>pages</c> (sayfa sayısı) metin olarak saklanıyor. Ona tam sayılar için bir tür verin.",
+        "hint": "<c>pages</c> satırında türü <c>INTEGER</c> yapın.",
+        "done": "Artık 90, 100'den önce sıralanır. Metin olsaydı sonra gelirdi."
+      },
+      "exactNumber": {
+        "title": "Bir fiyat",
+        "body": "Parada ondalık basamaklar gerekir ve değer kesin olmalıdır. <c>price</c> (fiyat) için doğru türü seçin.",
+        "hint": "<c>price</c> sütununun türünü <c>DECIMAL</c> yapın.",
+        "done": "<c>DECIMAL</c> kuruşlarınızı asla yuvarlamaz."
+      },
+      "yesOrNo": {
+        "title": "Evet veya hayır",
+        "body": "Bir kitap stokta ya vardır ya yoktur. Hangi türün yalnızca iki değeri var?",
+        "hint": "<c>in_stock</c> (stokta) sütununun türünü <c>BOOLEAN</c> yapın.",
+        "done": "“Evet”, “E” ve “var” arasında tahmin yürütmek yok."
+      },
+      "calendarDate": {
+        "title": "Bir gün",
+        "body": "<c>published_on</c> kitabın yayımlandığı gündür. Saatin önemi yok.",
+        "hint": "<c>published_on</c> sütununun türünü <c>DATE</c> yapın.",
+        "done": "Veritabanı artık geçen yıl çıkan tüm kitapları bulabilir."
+      },
+      "chooseKey": {
+        "title": "Anahtarı seçin",
+        "body": "Bu tablonun henüz birincil anahtarı yok. Hangi sütun hiç tekrarlanmaz? <c>member_id</c> (üye numarası) sütununu anahtar yapın.",
+        "hint": "<c>member_id</c> sütununun solundaki anahtar simgesini seçin.",
+        "done": "Artık her üye birbirinden ayırt edilebilir."
+      },
+      "numberRows": {
+        "title": "Sayma işini veritabanına bırakın",
+        "body": "Her üye için yeni bir numara seçmek yorucu olurdu. <c>member_id</c> için otomatik numaralandırmayı açın.",
+        "hint": "Sağdaki okla <c>member_id</c> ayarlarını açın, ardından “Satırları otomatik numaralandır” kutusunu işaretleyin.",
+        "done": "Yeni üyeler, kimse düşünmeden sıradaki numarayı alır."
+      },
+      "connectOrders": {
+        "title": "Siparişleri müşterilere bağlayın",
+        "body": "Bir müşteri birçok sipariş verebilir. <c>customers</c> (müşteriler) ile <c>orders</c> (siparişler) arasında bu ilişkiyi kurun.",
+        "hint": "“İlişki ekle” düğmesini seçin. Birinci tablo <c>customers</c>, ikinci tablo <c>orders</c>, ilişki türü bire çok olmalı.",
+        "done": "<c>orders</c> tablosunda artık <c>customer_id</c> sütunu var. Veritabanı, var olmayan müşterileri kabul etmez."
+      },
+      "chooseDeletion": {
+        "title": "Bir müşteri silinirse ne olur?",
+        "body": "Veritabanı normalde siparişi olan bir müşterinin silinmesini reddeder. Bu siparişlerin de silinmesini istediğimizi varsayalım.",
+        "hint": "Tabloların arasındaki çizgiyi seçin. “customers tablosunda bir satır silindiğinde” altında aynı değişikliği uygulama seçeneğini seçin.",
+        "done": "Buna <c>CASCADE</c> denir. Etkisi büyüktür, bu yüzden dikkatli kullanın."
+      },
+      "oneToOne": {
+        "title": "Bire bir",
+        "body": "Her kullanıcının bir profili vardır ve her profil bir kullanıcıya aittir. <c>users</c> ile <c>profiles</c> tablolarını bağlayın.",
+        "hint": "“İlişki ekle” düğmesini, ardından <c>users</c>, <c>profiles</c> ve “Bire bir” seçeneklerini seçin.",
+        "done": "Yabancı anahtar aynı zamanda benzersizdir. Bu yüzden hiçbir kullanıcının ikinci bir profili olamaz."
+      },
+      "oneToMany": {
+        "title": "Bire çok",
+        "body": "Bir kullanıcı birçok yazı yazar, ama her yazının tek bir yazarı vardır. <c>users</c> ile <c>posts</c> tablolarını bağlayın.",
+        "hint": "“İlişki ekle” düğmesini, ardından <c>users</c>, <c>posts</c> ve “Bire çok” seçeneklerini seçin.",
+        "done": "En yaygın tür budur. Üç çizgiye ayrılan uç, “çok” tarafıdır."
+      },
+      "manyToMany": {
+        "title": "Çoka çok",
+        "body": "Bir yazının birçok etiketi olabilir, bir etiket de birçok yazıda bulunabilir. <c>posts</c> ile <c>tags</c> tablolarını bağlayın ve ne olduğunu izleyin.",
+        "hint": "“İlişki ekle” düğmesini, ardından <c>posts</c>, <c>tags</c> ve “Çoka çok” seçeneklerini seçin.",
+        "done": "Yeni bir tablo oluştu. Her satırı bir yazıyı bir etikete bağlar. Buna bağlantı tablosu denir."
+      },
+      "watchSql": {
+        "title": "Tasarım değişince SQL de değişir",
+        "body": "<c>customers</c> tablosuna <c>email</c> gibi bir sütun ekleyin ve SQL'i izleyin.",
+        "hint": "Özellikler panelinde “Sütun ekle” düğmesini seçin ve bir ad yazın.",
+        "done": "SQL her zaman diyagramınızla aynıdır. İkisini ayrı ayrı düzenlemezsiniz."
+      },
+      "switchDatabase": {
+        "title": "Her veritabanının bir şivesi var",
+        "body": "PostgreSQL, MySQL ve SQLite biraz farklı SQL konuşur. Başka bir veritabanı seçin ve <c>id</c> satırını karşılaştırın.",
+        "hint": "SQL panelinin üstündeki listeyi kullanın.",
+        "done": "Tasarım aynı kaldı. Yalnızca sözcükler değişti."
+      },
+      "requireEmail": {
+        "title": "Bir değeri zorunlu yapın",
+        "body": "E-posta adresi olmayan bir üyeye ulaşılamaz. <c>email</c> sütununun boş kalamamasını sağlayın.",
+        "hint": "Sağdaki okla <c>email</c> ayarlarını açın, ardından “Boş olabilir (NULL)” işaretini kaldırın.",
+        "done": "Bu kural SQL'de <c>NOT NULL</c> olarak yazılır."
+      },
+      "uniqueEmail": {
+        "title": "Tekrarları önleyin",
+        "body": "İki üye aynı hesabı paylaşmamalı. Her <c>email</c> değerinin farklı olmasını sağlayın.",
+        "hint": "<c>email</c> ayarlarında “Her değer farklı olmalı (UNIQUE)” kutusunu işaretleyin.",
+        "done": "Aynı adresi kullanan ikinci bir üye artık reddedilir."
+      },
+      "addIndex": {
+        "title": "Bir dizin ekleyin",
+        "body": "Danışma bütün gün soyadına göre arama yapıyor. <c>last_name</c> (soyadı) için bir dizin ekleyin.",
+        "hint": "Sütunların altındaki “Dizinler” bölümünü bulun ve artı düğmesini seçin. Ardından dizinin <c>last_name</c> sütununu kullandığını kontrol edin.",
+        "done": "Soyadına göre aramalar artık doğrudan ilgili satırlara gider."
+      },
+      "buildProject": {
+        "title": "Kurun",
+        "body": "Veritabanınızı tasarlayın. Aşağıdaki liste siz çalıştıkça işaretlenir. Acele etmenize gerek yok.",
+        "hint": "Önce tabloları, sonra sütunlarını oluşturun, en son bağlayın. Spor salonu için <c>members</c>, <c>classes</c> ve <c>bookings</c> ile başlayabilirsiniz.",
+        "done": "Bu, eksiksiz bir veritabanı tasarımı."
+      }
+    },
+    "questions": {
+      "whyDatabase": {
+        "prompt": "Veritabanı, tek bir uzun listeye göre neyi daha iyi yapar?",
+        "a": "Daha güzel görünür",
+        "b": "Her bilgiyi bir kez saklar",
+        "c": "Plan gerektirmez",
+        "explanation": "Her bilgi bir kez saklandığında unutulacak eski kopyalar kalmaz."
+      },
+      "whatIsRow": {
+        "prompt": "users tablosunda bir satır nedir?",
+        "a": "Bir kullanıcı",
+        "b": "Tüm e-posta adresleri",
+        "c": "Tablonun adı",
+        "explanation": "Satır tek bir şeydir. Tüm e-posta adresleri birlikte bir sütundur."
+      },
+      "whichTable": {
+        "prompt": "Bir sinema işletiyorsunuz. Hangisi ayrı bir tablo olmalı?",
+        "a": "Bir filmin süresi",
+        "b": "Koltukların rengi",
+        "c": "Filmler",
+        "explanation": "Filmler, birçok bilgisi olan bir kayıt türüdür. Süre bu bilgilerden biridir, yani bir sütundur."
+      },
+      "phoneType": {
+        "prompt": "Telefon numarası için hangi tür uygundur?",
+        "a": "INTEGER",
+        "b": "VARCHAR",
+        "c": "DECIMAL",
+        "explanation": "Telefon numaraları toplanmaz. Ayrıca sayı türleri baştaki 0'ı veya artı işaretini kaybeder."
+      },
+      "goodKey": {
+        "prompt": "En iyi birincil anahtar hangisidir?",
+        "a": "Ad ve soyad",
+        "b": "Doğum günü",
+        "c": "Veritabanının verdiği bir numara",
+        "explanation": "Adlar ve doğum günleri tekrarlanır. Yalnızca satırı tanımlamak için verilen bir numara tekrarlanmaz."
+      },
+      "whereKey": {
+        "prompt": "Bir müşterinin birçok siparişi var. Yabancı anahtar hangi tabloda bulunur?",
+        "a": "customers",
+        "b": "orders",
+        "c": "İkisinde de",
+        "explanation": "Her siparişin tek bir müşterisi vardır, bu yüzden tek bir anahtar yeterlidir. Müşteri tarafında ise koca bir liste gerekirdi."
+      },
+      "studentsCourses": {
+        "prompt": "Öğrenciler birden çok ders alır, derslerin de birden çok öğrencisi vardır. Bu hangi türdür?",
+        "a": "Bire bir",
+        "b": "Bire çok",
+        "c": "Çoka çok",
+        "explanation": "İki tarafta da birden çok olabilir. Bu yüzden ikisini, ders kayıtları gibi bir bağlantı tablosu bağlar."
+      },
+      "createTable": {
+        "prompt": "CREATE TABLE ne yapar?",
+        "a": "Yeni ve boş bir tablo oluşturur",
+        "b": "Bir diyagram çizer",
+        "c": "Bir satır ekler",
+        "explanation": "Tablonun biçimini oluşturur. Satırlar daha sonra INSERT ile eklenir."
+      },
+      "whenIndex": {
+        "prompt": "Dizin eklemek ne zaman işe yarar?",
+        "a": "O sütuna göre sık arama yapıyorsanız",
+        "b": "Garanti olsun diye her sütuna",
+        "c": "Yalnızca tablo boşken",
+        "explanation": "Dizin aramayı hızlandırır, ama her değişiklikte güncellenmesi gerekir. Sık arama yaptığınız sütunlara ekleyin."
+      }
+    },
+    "visuals": {
+      "anatomy": {
+        "label": "Tablonun parçası",
+        "row": "Satır",
+        "column": "Sütun",
+        "value": "Değer"
+      },
+      "oneList": {
+        "label": "Nasıl saklanır",
+        "list": "Tek liste",
+        "database": "Veritabanı",
+        "listNote": "Ada'nın e-posta adresi üç kez yazılmış.",
+        "databaseNote": "Her üye bir kez yazılır, ödünç kayıtları onlara numarayla başvurur."
+      },
+      "types": {
+        "label": "Veri türü",
+        "examples": "Örnekler"
+      },
+      "sameName": {
+        "add": "Her satıra bir anahtar ver",
+        "remove": "Anahtarı kaldır"
+      },
+      "linkedRows": {
+        "label": "Müşteri",
+        "note": "{count, plural, =0 {{name}: sipariş yok} one {{name}: # sipariş} other {{name}: # sipariş}}"
+      },
+      "cardinality": {
+        "label": "İlişki türü",
+        "oneToOne": "Bir kullanıcının bir profili, bir profilin bir kullanıcısı vardır.",
+        "oneToMany": "Bir kullanıcının birçok yazısı vardır, ama bir yazının tek kullanıcısı olur.",
+        "manyToMany": "Bir yazının birçok etiketi, bir etiketin birçok yazısı vardır."
+      },
+      "sqlLines": {
+        "label": "SQL satırları",
+        "create": "customers adlı bir tablo oluştur. Sütunları parantez içinde sıralanır.",
+        "id": "Her satırı tanımlayan bir sayı. PRIMARY KEY onu anahtar yapar.",
+        "name": "En fazla 255 karakterlik metin. NOT NULL, boş kalamayacağı anlamına gelir.",
+        "end": "Sütun listesi burada biter. Noktalı virgül komutu tamamlar."
+      },
+      "index": {
+        "scan": "Dizin olmadan ara",
+        "lookup": "Dizinle ara",
+        "start": "Yilmaz soyadlı üyeyi bulun.",
+        "result": "{count, plural, one {# satır okununca bulundu.} other {# satır okununca bulundu.}}"
+      }
+    },
+    "skip": "Atla"
+  },
+  "inspection": {
+    "summary": "{errors, plural, =0 {Hata yok} one {# hata} other {# hata}}, {advice, plural, =0 {öneri yok} one {# öneri} other {# öneri}}",
+    "note": "Hatalar, {dialect} için SQL oluşturulmasını engeller. Uyarılar ve öneriler isteğe bağlıdır; bunları tasarımınıza göre değerlendirin.",
+    "empty": {
+      "title": "Denetlenecek bir şey yok",
+      "description": "Bir tablo eklediğinizde tasarımınız burada denetlenir."
+    },
+    "clean": {
+      "title": "Sorun bulunamadı",
+      "description": "Tasarımınız tüm denetimlerden geçti."
+    },
+    "severity": {
+      "error": "Hata",
+      "warning": "Uyarı",
+      "suggestion": "Öneri"
+    },
+    "correction": "Ne yapmalı?",
+    "fix": "Düzelt",
+    "fixAll": "{count, plural, other {# yerin tümünü düzelt}}",
+    "fixLabel": "Düzelt: {place}",
+    "codes": {
+      "primaryKeyMissing": {
+        "title": "Birincil anahtar yok",
+        "why": "Anahtar olmadan iki satır tamamen aynı olabilir ve diğer tablolar bir satıra başvuramaz.",
+        "fix": "Bir anahtar ekleyin. Genellikle veritabanının verdiği bir numara kullanılır."
+      },
+      "relationshipMissing": {
+        "title": "Başvuru gibi görünüyor ama değil",
+        "why": "Ad başka bir tabloyu gösteriyor, ama orada bulunmayan bir değerin yazılmasını engelleyen bir şey yok.",
+        "fix": "Sütunu o tabloya bağlayın."
+      },
+      "moneyIsApproximate": {
+        "title": "Para, yaklaşık sayı olarak saklanıyor",
+        "why": "REAL ve DOUBLE yuvarlama yapar, bu yüzden toplamlar bir kuruş şaşabilir.",
+        "fix": "Kesin değer tutan DECIMAL türünü kullanın."
+      },
+      "codeStoredAsNumber": {
+        "title": "Telefon veya posta kodu sayı olarak saklanıyor",
+        "why": "Sayılar baştaki 0'ı kaybeder; artı işareti veya boşluk içeremez.",
+        "fix": "VARCHAR kullanın."
+      },
+      "dateStoredAsText": {
+        "title": "Tarih, metin olarak saklanıyor",
+        "why": "Metin tarihler yanlış sıralanır ve olmayan tarihler kabul edilir.",
+        "fix": "DATE, saat de önemliyse TIMESTAMP kullanın."
+      },
+      "numberStoredAsText": {
+        "title": "Sayı, metin olarak saklanıyor",
+        "why": "Veritabanı metinleri toplayamaz ve 100, 90'dan önce sıralanır.",
+        "fix": "Değerler harf içermiyorsa bir sayı türü kullanın."
+      },
+      "flagStoredAsText": {
+        "title": "Evet veya hayır, metin olarak saklanıyor",
+        "why": "Metin, “evet”, “E” ve “var” değerlerinin birlikte bulunmasına izin verir.",
+        "fix": "İkiden fazla yanıt yoksa BOOLEAN kullanın."
+      },
+      "foreignKeyWithoutIndex": {
+        "title": "Dizini olmayan ilişki",
+        "why": "İlişkili satırları bulmak veya başvurulan satırı silmek tüm tabloyu okur. Tablo büyüdükçe bu önem kazanır. MySQL bu dizini kendisi ekler.",
+        "fix": "Tablo büyüyecekse bir dizin ekleyin."
+      },
+      "indexRedundant": {
+        "title": "Yararı olmayan dizin",
+        "why": "Başka bir dizin veya anahtar aynı sütunlarla başlıyor. Bu dizin yalnızca kaydetmeyi yavaşlatır.",
+        "fix": "Dizini kaldırın."
+      },
+      "columnsRepeated": {
+        "title": "Numaralı sütunlar",
+        "why": "telefon1 ve telefon2 gibi sütunlar sabit bir sınır koyar ve aramayı zorlaştırır.",
+        "fix": "Sayıları artabilecekse ayrı bir tabloya taşıyın. Adres satırları bu şekilde kalabilir."
+      },
+      "listInColumn": {
+        "title": "Tek sütunda birden çok değer",
+        "why": "Metin içindeki bir liste denetlenemez ve diğer tablolara bağlanamaz.",
+        "fix": "Bunun yerine ilişki kurun. Genellikle çoka çok ilişki uygundur."
+      },
+      "detailCopied": {
+        "title": "İlişkili tabloda zaten bulunan bilgi",
+        "why": "Aynı bilgi iki kez saklanıyor, bu yüzden kopyalardan biri eskiyebilir.",
+        "fix": "Faturadaki gibi o anki değerin korunması gerekmiyorsa kopyayı kaldırın."
+      },
+      "tableNameMissing": {
+        "title": "Adsız tablo",
+        "why": "SQL her tabloya adıyla başvurur.",
+        "fix": "Tabloya bir ad verin."
+      },
+      "tableNameTooLong": {
+        "title": "Tablo adı çok uzun",
+        "why": "Veritabanları en fazla 63 bayta izin verir. ş gibi harfler iki bayt tutar.",
+        "fix": "Adı kısaltın."
+      },
+      "tableNameDuplicate": {
+        "title": "Aynı ada sahip tablolar",
+        "why": "İki tablo aynı adı kullanamaz. Büyük ve küçük harf farkı sayılmaz.",
+        "fix": "Birinin adını değiştirin."
+      },
+      "tableNameInvalid": {
+        "title": "Tablo adında yasak karakter",
+        "why": "Görünmeyen denetim karakterleri adlarda kullanılamaz.",
+        "fix": "Adı yeniden yazın."
+      },
+      "tableWithoutColumns": {
+        "title": "Sütunsuz tablo",
+        "why": "Tablonun verileri saklayacak bir yere ihtiyacı var.",
+        "fix": "En az bir sütun ekleyin."
+      },
+      "columnNameMissing": {
+        "title": "Adsız sütun",
+        "why": "SQL her sütuna adıyla başvurur.",
+        "fix": "Sütuna bir ad verin."
+      },
+      "columnNameTooLong": {
+        "title": "Sütun adı çok uzun",
+        "why": "Veritabanları en fazla 63 bayta izin verir. ş gibi harfler iki bayt tutar.",
+        "fix": "Adı kısaltın."
+      },
+      "columnNameDuplicate": {
+        "title": "Aynı ada sahip sütunlar",
+        "why": "Veritabanı bunları ayırt edemez. Büyük ve küçük harf farkı sayılmaz.",
+        "fix": "Birinin adını değiştirin veya silin."
+      },
+      "columnNameInvalid": {
+        "title": "Sütun adında yasak karakter",
+        "why": "Görünmeyen denetim karakterleri adlarda kullanılamaz.",
+        "fix": "Adı yeniden yazın."
+      },
+      "enumWithoutValues": {
+        "title": "İzin verilen değeri olmayan ENUM",
+        "why": "Liste boşsa hiçbir değer kabul edilmez.",
+        "fix": "İzin verilen en az bir değer ekleyin."
+      },
+      "enumValueInvalid": {
+        "title": "Kullanılamayan ENUM değeri",
+        "why": "Değerler boş veya 63 bayttan uzun olamaz.",
+        "fix": "Değeri düzeltin veya kaldırın."
+      },
+      "enumValueDuplicate": {
+        "title": "İki kez yazılmış ENUM değeri",
+        "why": "İzin verilen her değer farklı olmalıdır.",
+        "fix": "Tekrarlanan değeri kaldırın."
+      },
+      "nativeTypeInvalid": {
+        "title": "Geçersiz kesin tür",
+        "why": "Metin bir tür adı değil, bu yüzden SQL çalışmaz.",
+        "fix": "Kesin türü düzeltin veya boşaltın."
+      },
+      "defaultInvalid": {
+        "title": "Türe uymayan varsayılan değer",
+        "why": "Sütun kendi varsayılan değerini saklayamaz.",
+        "fix": "Varsayılan değeri veya türü değiştirin."
+      },
+      "defaultExpressionInvalid": {
+        "title": "Eksik varsayılan ifade",
+        "why": "İfade boş, tamamlanmamış veya birden fazla ifadeden oluşuyor.",
+        "fix": "Tek ve eksiksiz bir SQL ifadesi yazın."
+      },
+      "checkInvalid": {
+        "title": "Eksik kural",
+        "why": "Kural boş, tamamlanmamış veya birden fazla ifadeden oluşuyor.",
+        "fix": "price >= 0 gibi tek ve eksiksiz bir koşul yazın."
+      },
+      "foreignKeyTargetNotUnique": {
+        "title": "Tekrarlanabilen sütunlara kurulan ilişki",
+        "why": "Başvuru tek bir satırı göstermelidir. Bu yüzden hedef birincil anahtar veya benzersiz olmalıdır.",
+        "fix": "Hedef sütunları yeniden benzersiz yapın veya ilişkiyi silin."
+      },
+      "foreignKeyTypeMismatch": {
+        "title": "Farklı türler arasında ilişki",
+        "why": "Karşılaştırılabilmeleri için iki sütunun türü aynı olmalıdır.",
+        "fix": "İlişkiyi silip yeniden oluşturun."
+      },
+      "setNullOnRequiredColumn": {
+        "title": "Zorunlu sütunu boşaltan ilişki",
+        "why": "Sütun boş olamaz, bu yüzden veritabanı bu işlemi yapamaz.",
+        "fix": "Boş değerlere izin verin veya başka bir işlem seçin."
+      },
+      "sqliteTableNameReserved": {
+        "title": "SQLite'ın ayırdığı tablo adı",
+        "why": "SQLite, sqlite_ ile başlayan adları kendisi için ayırır.",
+        "fix": "Başka bir ad seçin."
+      },
+      "postgresqlColumnNameReserved": {
+        "title": "PostgreSQL'in ayırdığı sütun adı",
+        "why": "PostgreSQL her tabloya bu adla gizli bir sütun ekler.",
+        "fix": "Başka bir ad seçin."
+      },
+      "mysqlTableNameUnsupported": {
+        "title": "MySQL'in kullanamadığı tablo adı",
+        "why": "MySQL adlarda emojiye veya sonda boşluğa izin vermez.",
+        "fix": "Bu karakterleri kaldırın."
+      },
+      "mysqlColumnNameUnsupported": {
+        "title": "MySQL'in kullanamadığı sütun adı",
+        "why": "MySQL adlarda emojiye veya sonda boşluğa izin vermez.",
+        "fix": "Bu karakterleri kaldırın."
+      },
+      "mysqlKeyNeedsLength": {
+        "title": "Sabit uzunluğu olmayan sütunda anahtar",
+        "why": "MySQL, anahtar ve dizinlerde yalnızca uzunluğu sınırlı sütunları kullanabilir.",
+        "fix": "Bunun yerine VARCHAR kullanın."
+      },
+      "mysqlKeyTooLong": {
+        "title": "MySQL için çok uzun anahtar",
+        "why": "Bir anahtar veya dizin toplam en fazla 768 karakteri kapsayabilir.",
+        "fix": "Sütunları kısaltın veya daha az sütun kullanın."
+      },
+      "mysqlRowTooLarge": {
+        "title": "MySQL için çok büyük satır",
+        "why": "Bir satırdaki sütunların toplamı en fazla 65.535 bayt olabilir.",
+        "fix": "Sütunları kısaltın veya TEXT kullanın."
+      },
+      "mysqlCheckOnForeignKey": {
+        "title": "İlişkinin değiştirdiği sütunda kural",
+        "why": "İlişki kuralı bozabileceği için MySQL burada kurala izin vermez.",
+        "fix": "Kuralı kaldırın veya değişikliği reddeden bir işlem seçin."
+      },
+      "mysqlDescriptionTooLong": {
+        "title": "MySQL için çok uzun açıklama",
+        "why": "Sınır sütunlar için 1.024, tablolar için 2.048 karakterdir.",
+        "fix": "Açıklamayı kısaltın."
+      }
+    }
+  },
+  "assistant": {
+    "open": "Veritabanını anlat",
+    "title": "Veritabanını anlat",
+    "description": "Neyin kaydını tutmak istediğinizi kendi sözlerinizle yazın. Önerilen tabloları, tasarımınız değişmeden önce incelersiniz.",
+    "label": "Veritabanı ne için kullanılacak?",
+    "placeholder": "Müşterileri, ürünleri, kategorileri, siparişleri, sipariş kalemleri ve ödemeleri olan bir çevrimiçi mağaza.",
+    "privacy": "Yazdığınız açıklama, bu sitenin kullandığı yapay zekâ sağlayıcısına gönderilir. Tasarımınız gönderilmez.",
+    "submit": "Tasarım öner",
+    "waiting": "Veritabanınız tasarlanıyor. Bu işlem bir iki dakika sürebilir.",
+    "cancel": "İptal",
+    "reviewTitle": "Öneriyi inceleyin",
+    "reviewHint": "Öneriler hata içerebilir. Yeni tablolar sizinkilerin yanına eklenir, mevcut tablolarınız değişmez.",
+    "decisions": "Neden böyle tasarlandı?",
+    "changeDescription": "Açıklamayı değiştir",
+    "apply": "Tasarımıma ekle",
+    "errors": {
+      "unavailable": "Yardımcıya şu anda ulaşılamıyor. Diğer her şey çalışmaya devam ediyor.",
+      "busy": "Yardımcı sınırına ulaştı. Daha sonra yeniden deneyin.",
+      "declined": "Yardımcı bu açıklamayı yanıtlamadı. Farklı sözcüklerle yeniden deneyin.",
+      "failed": "Kullanılabilir bir öneri alınamadı. Yeniden deneyin veya daha küçük bir bölümü anlatın."
+    }
+  },
+  "design": {
+    "newTables": "{count, plural, other {# yeni tablo}}",
+    "linkingTable": "İki tabloyu çoka çok bağlar"
+  },
+  "import": {
+    "title": "Tasarım içe aktar",
+    "description": "Bir SQL betiğindeki veya SchemaPilot proje dosyasındaki tabloları alın. Dosyadaki hiçbir şey çalıştırılmaz.",
+    "chooseFile": "Dosya seç",
+    "fileHint": "SQL veya JSON, en fazla 10 MB. Dosyayı buraya da bırakabilirsiniz.",
+    "pasteLabel": "Veya SQL yapıştırın",
+    "continue": "Devam et",
+    "errors": {
+      "empty": "Bu dosya boş.",
+      "notProject": "Bu bir SchemaPilot proje dosyası değil veya dosya bozulmuş.",
+      "tooLarge": "Bu dosya 10 MB'tan büyük. Verileri değil, yalnızca yapıyı dışa aktarıp yeniden deneyin.",
+      "unreadable": "Bu dosya okunamadı. Yeniden seçmeyi deneyin."
+    },
+    "reviewTitle": "İçe aktarmayı inceleyin",
+    "projectHint": "Bu tablolar yeni bir proje olarak kaydedilecek.",
+    "designHint": "Yeni tablolar sizinkilerin yanına eklenir, mevcut tablolarınız değişmez. Bu işlemi geri alabilirsiniz.",
+    "dialect": "Yazıldığı veritabanı",
+    "dialectGuessed": "SQL'den anlaşıldı. Yanlışsa değiştirin.",
+    "dialectUnclear": "SQL'in hangi veritabanı için yazıldığı anlaşılmıyor. Bu seçimin doğru olduğunu kontrol edin.",
+    "noTables": "Hiç tablo okunamadı. Yukarıdaki veritabanını ve aşağıdaki notları kontrol edin.",
+    "problems": "{count, plural, other {İçe aktardıktan sonra giderilmesi gereken # sorun var. Düzenleyicide işaretlenir.}}",
+    "notImported": "Yazıldığı gibi aktarılmayanlar",
+    "complete": "Dosyadaki her şey içe aktarılacak.",
+    "back": "Geri",
+    "createProject": "Proje oluştur",
+    "addToDesign": "Tasarımıma ekle"
+  },
+  "importReports": {
+    "syntax": "Okunamadı. SQL'de şu bölümlerin çevresini kontrol edin:",
+    "statementSkipped": "Tablo tanımlamayan komutlar",
+    "detailSkipped": "Tasarımda tutulamayan ayrıntılar",
+    "typeReplaced": "TEXT ile değiştirilen türler",
+    "foreignKeyTypeChanged": "Başvurduğu sütunun türünü alan sütunlar",
+    "nameReplaced": "Standart adlarla değiştirilen adlar",
+    "tableUnknown": "SQL'de bulunmayan tablolar",
+    "columnUnknown": "Bulunmayan veya eşleşmeyen sütunlar",
+    "tableRepeated": "Birden fazla kez tanımlanan tablolar. İlk tanım kullanılır",
+    "line": "{line}. satır",
+    "tables": "{count} tabloda"
+  },
+  "sqlEdit": {
+    "title": "SQL olarak düzenle",
+    "description": "{dialect} betiğini değiştirin. Tasarımınız değişmeden önce farkları incelersiniz.",
+    "label": "Düzenlenecek SQL",
+    "review": "Değişiklikleri incele",
+    "noChanges": "Tasarımınız bu SQL ile zaten aynı.",
+    "reviewTitle": "Değişiklikleri inceleyin",
+    "reviewHint": "Tasarımınız yalnızca uyguladığınızda değişir. Bu işlemi geri alabilirsiniz.",
+    "notKept": "Tasarımda tutulamayanlar",
+    "back": "SQL'e dön",
+    "apply": "Değişiklikleri uygula",
+    "discardQuestion": "Düzenlemeleriniz silinsin mi?",
+    "keepEditing": "Düzenlemeye devam et",
+    "discard": "Sil",
+    "changes": {
+      "tableAdded": "Yeni tablo: {table}",
+      "tableRemoved": "{table} tablosu kaldırılıyor",
+      "tableRenamed": "{from} tablosunun yeni adı: {table}",
+      "tableChanged": "{table} tablosu: {aspects}",
+      "columnAdded": "Yeni sütun: {table}.{column}",
+      "columnRemoved": "{table}.{column} sütunu kaldırılıyor",
+      "columnRenamed": "{table}.{from} sütununun yeni adı: {column}",
+      "columnChanged": "{table}.{column} sütunu: {aspects}"
+    },
+    "columnAspects": {
+      "type": "tür",
+      "nullable": "NULL ayarı",
+      "default": "varsayılan değer",
+      "autoIncrement": "otomatik numaralandırma",
+      "description": "açıklama"
+    },
+    "tableAspects": {
+      "description": "açıklama",
+      "columnOrder": "sütun sırası",
+      "primaryKey": "birincil anahtar",
+      "uniques": "benzersizlik kuralları",
+      "indexes": "dizinler",
+      "foreignKeys": "ilişkiler",
+      "checks": "CHECK kuralları"
+    }
+  }
+}

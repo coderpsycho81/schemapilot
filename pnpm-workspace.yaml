@@ -1,0 +1,6 @@
+packages:
+  - apps/*
+  - packages/*
+allowBuilds:
+  # Only prints a message. Installed by jspdf, which works without it.
+  core-js: false

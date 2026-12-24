@@ -1,0 +1,21 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Include what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      description: SQL or an exported project file helps a lot. Remove anything private first.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Browser and device
+    validations:
+      required: true

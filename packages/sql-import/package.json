@@ -1,0 +1,23 @@
+{
+  "name": "@schemapilot/sql-import",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reads PostgreSQL, MySQL and SQLite table definitions into the schema model",
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@schemapilot/schema-core": "workspace:*",
+    "@schemapilot/sql-engine": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "fast-check": "^5.0.1",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,1152 @@
+{
+  "common": {
+    "productName": "SchemaPilot",
+    "homeLink": "SchemaPilot home",
+    "skipToContent": "Skip to content",
+    "cancel": "Cancel",
+    "close": "Close",
+    "loading": "Loading…",
+    "academy": "SchemaPilot Academy"
+  },
+  "footer": {
+    "presentedBy": "Presented by <author>coderpsycho</author>",
+    "profilesLabel": "coderpsycho online"
+  },
+  "preferences": {
+    "language": "Language",
+    "languageLoadFailed": "This language couldn't be loaded. Check your connection and try again.",
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme"
+  },
+  "landing": {
+    "title": "SchemaPilot: visual database design",
+    "description": "An open-source tool for designing databases visually, in English and Turkish.",
+    "headline": "Draw your database. See how it connects.",
+    "intro": "SchemaPilot is an open-source workspace for designing tables and the relationships between them, whether or not you know SQL.",
+    "pathsLabel": "Choose how to begin",
+    "design": {
+      "title": "Start designing",
+      "description": "Go straight to the workspace. No account needed."
+    },
+    "learn": {
+      "title": "Start learning",
+      "description": "Guided lessons for people new to databases.",
+      "status": "{completed} of {total} lessons done"
+    },
+    "status": "Free and open source. No account needed: your projects stay in this browser.",
+    "previewLabel": "Example diagram: each order belongs to one customer, and each order contains many order items.",
+    "projectsLink": "Projects"
+  },
+  "editor": {
+    "title": "{name} | SchemaPilot",
+    "workspaceLabel": "Database workspace",
+    "viewsLabel": "Workspace views",
+    "panels": {
+      "tables": "Tables",
+      "diagram": "Diagram",
+      "inspector": "Inspector",
+      "sql": "SQL",
+      "check": "Schema Inspector"
+    },
+    "toggles": {
+      "label": "Panels",
+      "tables": "Toggle tables panel",
+      "inspector": "Toggle inspector panel",
+      "sql": "Toggle SQL panel"
+    },
+    "resize": {
+      "tables": "Resize tables panel",
+      "inspector": "Resize inspector panel",
+      "sql": "Resize SQL panel"
+    },
+    "empty": {
+      "tables": {
+        "title": "No tables yet",
+        "description": "The tables in your design are listed here."
+      },
+      "diagram": {
+        "title": "Your diagram is empty",
+        "description": "A table holds one kind of thing, such as customers or orders. Add your first one to begin."
+      },
+      "inspector": {
+        "title": "Nothing selected",
+        "description": "Select a table or a relationship to edit it."
+      }
+    },
+    "allProjects": "All projects",
+    "projectName": "Project name",
+    "undo": "Undo",
+    "redo": "Redo",
+    "save": {
+      "saved": "Saved",
+      "saving": "Saving…"
+    },
+    "conflict": {
+      "message": "This project was changed in another tab. Your latest changes here are not saved.",
+      "reload": "Load the other version",
+      "copy": "Save mine as a copy"
+    },
+    "newTableName": "new_table",
+    "newColumnName": "new_column",
+    "addTable": "Add table",
+    "addRelationship": "Add relationship",
+    "searchTables": "Search tables",
+    "noMatches": "No table matches your search.",
+    "hasIssues": "Needs attention",
+    "back": "Back",
+    "editSelection": "Edit {name}",
+    "canvas": {
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "fit": "Fit diagram to screen",
+      "arrange": "Arrange tables automatically",
+      "controls": "Canvas controls",
+      "tableLabel": "Table {name}",
+      "relationshipLabel": "Relationship from {parent} to {child}",
+      "connect": "Drag to another table to create a relationship",
+      "tableHelp": "Press Enter or Space to select. Use the arrow keys to move the table and Delete to remove it.",
+      "relationshipHelp": "Press Enter or Space to select. Press Delete to remove the relationship.",
+      "moved": "Table moved to x {x}, y {y}"
+    },
+    "saveFailed": "Not saved. Your next change will try again.",
+    "export": {
+      "label": "Import and export",
+      "json": "Project file (JSON)",
+      "sql": "SQL for {dialect}",
+      "blocked": "Fix the problems in the SQL panel first",
+      "import": "Import tables…",
+      "png": "Image (PNG)",
+      "svg": "Vector image (SVG)",
+      "pdf": "PDF document",
+      "working": "Preparing the file…",
+      "failedTitle": "The export didn't work",
+      "failedDescription": "The file couldn't be created. Check your connection and try again, or choose another format."
+    },
+    "addFromTemplate": "Add from template",
+    "templates": {
+      "users": "Users",
+      "products": "Products",
+      "categories": "Categories",
+      "orders": "Orders",
+      "posts": "Posts",
+      "events": "Events"
+    },
+    "bottomTabs": "Bottom panel"
+  },
+  "errors": {
+    "notFound": {
+      "title": "Page not found",
+      "description": "The address may be mistyped, or the page may have moved.",
+      "action": "Go to the home page"
+    },
+    "unexpected": {
+      "title": "Something went wrong",
+      "description": "This page couldn't be displayed. Trying again may fix it.",
+      "action": "Try again"
+    }
+  },
+  "projects": {
+    "title": "Projects | SchemaPilot",
+    "heading": "Projects",
+    "storageNote": "Projects are saved in this browser on this device.",
+    "create": "New project",
+    "untitled": "Untitled project",
+    "example": "Open an example",
+    "exampleName": "Online store",
+    "copyName": "{name} copy",
+    "tableCount": "{count, plural, =0 {No tables} one {# table} other {# tables}}",
+    "updated": "Edited {date}",
+    "actions": "Actions for {name}",
+    "rename": "Rename",
+    "duplicate": "Duplicate",
+    "delete": "Delete",
+    "nameLabel": "Project name",
+    "renameTitle": "Rename project",
+    "renameAction": "Save name",
+    "deleteTitle": "Delete “{name}”?",
+    "deleteDescription": "The project and its tables will be removed from this browser. This can't be undone.",
+    "deleteAction": "Delete project",
+    "empty": {
+      "title": "No projects yet",
+      "description": "Create a project to start designing your first database."
+    },
+    "storageError": "Your browser's storage couldn't be used. Private windows and strict privacy settings can block it.",
+    "missing": {
+      "title": "Project not found",
+      "description": "It may have been deleted, or it was created in another browser.",
+      "action": "See all projects"
+    },
+    "unreadable": {
+      "title": "This project can't be opened",
+      "description": "Its saved data is damaged or was made by a newer version of SchemaPilot.",
+      "action": "See all projects"
+    },
+    "import": "Import"
+  },
+  "inspector": {
+    "tableName": "Table name",
+    "description": "Description",
+    "columns": "Columns",
+    "addColumn": "Add column",
+    "deleteTable": "Delete table",
+    "selectedTables": "{count, plural, one {# table selected} other {# tables selected}}",
+    "deleteTables": "Delete selected tables",
+    "column": {
+      "name": "Column name",
+      "type": "Data type",
+      "settings": "Settings for {name}",
+      "setPrimaryKey": "Make {name} a primary key",
+      "unsetPrimaryKey": "Remove {name} from the primary key",
+      "primaryKeyHint": "The primary key identifies each row",
+      "length": "Length",
+      "precision": "Total digits",
+      "scale": "Decimal places",
+      "nullable": "Can be empty (NULL)",
+      "unique": "Every value must be different (UNIQUE)",
+      "autoIncrement": "Number rows automatically",
+      "default": "Default value",
+      "defaultNone": "None",
+      "defaultLiteral": "Fixed value",
+      "defaultNow": "Current date and time",
+      "defaultUuid": "Random UUID",
+      "defaultExpression": "SQL expression",
+      "defaultLiteralValue": "Fixed value",
+      "defaultExpressionValue": "SQL expression",
+      "references": "References",
+      "referencesNone": "No other table",
+      "typeFollows": "The type follows the referenced column.",
+      "compositeReference": "Part of a relationship that uses several columns.",
+      "moveUp": "Move up",
+      "moveDown": "Move down",
+      "delete": "Delete column",
+      "enumValues": "Allowed values, one per line",
+      "exactType": "Exact type in {dialect}",
+      "exactTypeHint": "Leave empty to use the type shown."
+    },
+    "sets": {
+      "uniques": "Unique combinations",
+      "uniquesHint": "No two rows may share the same values in all of these columns.",
+      "addUnique": "Add unique combination",
+      "removeUnique": "Remove unique combination",
+      "indexes": "Indexes",
+      "indexesHint": "An index speeds up searches on these columns.",
+      "addIndex": "Add index",
+      "removeIndex": "Remove index",
+      "choose": "Columns, in order"
+    },
+    "relationships": "Relationships",
+    "noRelationships": "This table isn't connected to another table.",
+    "relationship": {
+      "heading": "Relationship",
+      "kind": "Type of relationship",
+      "onDelete": "When a row in {parent} is deleted",
+      "onUpdate": "When a key in {parent} changes",
+      "actions": {
+        "noAction": "Refuse while rows in {child} use it",
+        "restrict": "Refuse immediately while rows in {child} use it",
+        "cascade": "Apply the same change to rows in {child}",
+        "setNull": "Empty the reference in {child}"
+      },
+      "delete": "Delete relationship",
+      "deleteHint": "The columns stay in the table.",
+      "keyedHint": "The foreign key is also the primary key, so each row can only appear once.",
+      "junctionHint": "{junction} connects these tables. It has columns of its own, so the type can't be changed.",
+      "setNullHint": "Emptying the reference requires a column that can be empty.",
+      "deleteJunctionHint": "{junction} will be removed too, since it only links these tables."
+    },
+    "checks": {
+      "title": "Rules",
+      "hint": "A CHECK rule must be true for every row, for example price >= 0. If you rename a column, update its rules too.",
+      "add": "Add rule",
+      "remove": "Remove rule",
+      "label": "Rule (CHECK)"
+    },
+    "keyLegend": "marks the primary key"
+  },
+  "relationship": {
+    "title": "Add relationship",
+    "description": "Connect two tables so rows in one can refer to rows in the other.",
+    "parent": "First table",
+    "child": "Second table",
+    "choose": "Choose a table",
+    "cardinality": "How are they related?",
+    "create": "Create relationship",
+    "oneToOne": {
+      "name": "One to one",
+      "sentence": "Each {parent} row has at most one {child} row."
+    },
+    "oneToMany": {
+      "name": "One to many",
+      "sentence": "Each {parent} row can have many {child} rows."
+    },
+    "manyToMany": {
+      "name": "Many to many",
+      "sentence": "Rows in {parent} and {child} can be linked in any combination."
+    },
+    "addsColumns": "Adds {columns} to {child}.",
+    "addsTable": "Adds a table named {table} that links the two.",
+    "missingKey": "{table} needs a primary key before other tables can refer to it.",
+    "needTables": "Add a table first."
+  },
+  "issues": {
+    "heading": "Needs attention",
+    "tableNameMissing": "Give this table a name.",
+    "tableNameTooLong": "The table name is too long. Databases allow up to 63 bytes.",
+    "tableNameDuplicate": "Another table has the same name.",
+    "tableWithoutColumns": "Add at least one column.",
+    "columnNameMissing": "A column has no name.",
+    "columnNameTooLong": "The column name “{column}” is too long. Databases allow up to 63 bytes.",
+    "columnNameDuplicate": "More than one column is named “{column}”.",
+    "foreignKeyTargetNotUnique": "The relationship to {target} refers to columns that are no longer its primary key or unique.",
+    "foreignKeyTypeMismatch": "The relationship to {target} joins columns of different types.",
+    "setNullOnRequiredColumn": "The relationship to {target} empties a column that can't be empty.",
+    "tableNameInvalid": "The table name contains a character that can't be used.",
+    "columnNameInvalid": "The column name “{column}” contains a character that can't be used.",
+    "enumWithoutValues": "“{column}” needs at least one allowed value.",
+    "enumValueInvalid": "An allowed value of “{column}” is empty or too long. The limit is 63 bytes.",
+    "enumValueDuplicate": "“{column}” lists the same allowed value twice.",
+    "nativeTypeInvalid": "The exact type of “{column}” isn't a valid type name.",
+    "defaultInvalid": "The default value of “{column}” doesn't fit its type.",
+    "defaultExpressionInvalid": "The default expression of “{column}” is empty or incomplete, or contains more than one expression.",
+    "checkInvalid": "A rule is empty or incomplete, or contains more than one expression.",
+    "sqliteTableNameReserved": "SQLite reserves names that start with sqlite_.",
+    "postgresqlColumnNameReserved": "PostgreSQL already uses the name “{column}” in every table.",
+    "mysqlTableNameUnsupported": "MySQL doesn't allow emoji in the table name, or a space at its end.",
+    "mysqlColumnNameUnsupported": "MySQL doesn't allow emoji in the column name “{column}”, or a space at its end.",
+    "mysqlKeyNeedsLength": "MySQL can't use “{column}” in a key or index because its type has no fixed length. Use VARCHAR instead.",
+    "mysqlKeyTooLong": "A key or index is too long for MySQL. The limit is 768 characters in total.",
+    "mysqlRowTooLarge": "The columns are too long for one MySQL row. Shorten them or use TEXT.",
+    "mysqlCheckOnForeignKey": "MySQL doesn't allow a rule on a column that a relationship can change.",
+    "mysqlDescriptionTooLong": "A description is too long for MySQL. The limit is 1,024 characters for columns and 2,048 for tables."
+  },
+  "sql": {
+    "dialect": "Database",
+    "edit": "Edit as SQL",
+    "copy": "Copy SQL",
+    "copied": "Copied",
+    "copyFailed": "Couldn't copy. Select the text and copy it instead.",
+    "download": "Download SQL",
+    "code": "Generated SQL",
+    "empty": {
+      "title": "No SQL yet",
+      "description": "Add a table and the SQL that creates it appears here."
+    },
+    "blocked": {
+      "title": "{count, plural, one {# problem to fix first} other {# problems to fix first}}",
+      "description": "{dialect} would reject this design. Choose a problem to go to its table."
+    },
+    "notesTitle": "{count, plural, one {# thing to know about {dialect}} other {# things to know about {dialect}}}",
+    "notes": {
+      "mysqlTimestampRange": "TIMESTAMP only holds dates from 1970 to 2038.",
+      "mysqlLongVarchar": "VARCHAR this long doesn't fit in a row, so MEDIUMTEXT is used and the length isn't enforced.",
+      "sqliteLengthNotEnforced": "Text can be longer than the length you set.",
+      "sqliteDecimalInexact": "Decimals may be stored as approximate numbers. For money, consider whole cents in an INTEGER.",
+      "sqliteStoredAsText": "Stored as plain text, so the format isn't checked.",
+      "sqliteForeignKeysOff": "Relationships are only enforced after running PRAGMA foreign_keys = ON on each connection."
+    }
+  },
+  "mode": {
+    "label": "Mode",
+    "explain": "Explain: {term}",
+    "beginner": {
+      "name": "Beginner",
+      "description": "Beginner mode shows the essentials and explains them.",
+      "change": "Show all settings"
+    },
+    "advanced": {
+      "name": "Advanced",
+      "description": "Advanced mode shows every setting.",
+      "change": "Show only the essentials"
+    }
+  },
+  "terms": {
+    "table": {
+      "name": "Table",
+      "body": "A table holds one kind of thing, such as customers. It works like a sheet with rows and columns."
+    },
+    "column": {
+      "name": "Column",
+      "body": "A column is one detail that every row has, such as an email address."
+    },
+    "primaryKey": {
+      "name": "Primary key",
+      "body": "The value that identifies each row. It is never empty and never repeats, so other tables can refer to it."
+    },
+    "foreignKey": {
+      "name": "Foreign key",
+      "body": "A column that holds the key of a row in another table. An order uses one to say which customer placed it."
+    },
+    "relationship": {
+      "name": "Relationship",
+      "body": "A connection between two tables. The database uses it to refuse references to rows that don't exist."
+    },
+    "nullable": {
+      "name": "Empty values (NULL)",
+      "body": "NULL means that no value is known. Leave this off for details that every row must have."
+    },
+    "unique": {
+      "name": "Unique values",
+      "body": "The database refuses a value that another row already has. This suits email addresses and usernames."
+    },
+    "autoIncrement": {
+      "name": "Automatic numbering",
+      "body": "The database gives each new row the next number, so you never have to choose one."
+    },
+    "default": {
+      "name": "Default value",
+      "body": "The value a new row gets when none is given, such as today's date."
+    },
+    "index": {
+      "name": "Index",
+      "body": "Like the index of a book, it finds rows without reading everything. Each index makes saving a little slower."
+    }
+  },
+  "types": {
+    "smallint": "whole numbers from −32,768 to 32,767",
+    "integer": "whole numbers up to about 2 billion",
+    "bigint": "very large whole numbers, often used for keys",
+    "decimal": "exact numbers with decimal places, such as prices",
+    "real": "approximate numbers, such as measurements",
+    "double": "approximate numbers with more precision",
+    "boolean": "yes or no, stored as true or false",
+    "varchar": "short text with a maximum length, such as names",
+    "char": "text that always has the same length, such as country codes",
+    "text": "text of any length, such as a description",
+    "enum": "one value from a list that you define",
+    "date": "a day, without a time",
+    "time": "a time of day, without a date",
+    "timestamp": "a date and a time",
+    "timestamptz": "an exact moment, whatever the time zone",
+    "uuid": "a long random identifier",
+    "json": "structured data without fixed columns",
+    "binary": "raw data, such as a small file"
+  },
+  "academy": {
+    "title": "Academy | SchemaPilot",
+    "lessonTitle": "{lesson} | SchemaPilot Academy",
+    "heading": "SchemaPilot Academy",
+    "intro": "Learn how databases work by building them. Ten short lessons in the real editor, and no experience needed.",
+    "progress": "{completed} of {total} lessons done",
+    "storageNote": "Your progress is saved in this browser. You can take the lessons in any order.",
+    "start": "Start learning",
+    "resume": "Continue learning",
+    "allDone": "You finished every lesson. Repeat any of them, or start a design of your own.",
+    "design": "Start designing",
+    "state": {
+      "completed": "Done",
+      "inProgress": "In progress"
+    },
+    "lessonNumber": "Lesson {number} of {total}",
+    "stepNumber": "Step {number} of {total}",
+    "coach": "Lesson instructions",
+    "leave": "Back to all lessons",
+    "restart": "Restart lesson",
+    "minimize": "Hide instructions",
+    "expand": "Show instructions",
+    "back": "Back",
+    "next": "Next",
+    "finish": "Finish lesson",
+    "hint": "Show a hint",
+    "solve": "Do it for me",
+    "example": "Show me an example",
+    "exampleNote": "The example replaces your design. Undo brings yours back.",
+    "taskLabel": "Your turn",
+    "questionLabel": "Quick check (optional)",
+    "doneLabel": "Well done.",
+    "correct": "That's right.",
+    "incorrect": "Not quite. Try another answer.",
+    "goalDone": "Done:",
+    "goalOpen": "To do:",
+    "completed": {
+      "title": "Lesson complete",
+      "body": "You finished “{lesson}”.",
+      "next": "Next: {lesson}",
+      "all": "You have finished every lesson. You're ready to design databases of your own.",
+      "keep": "Keep as a project",
+      "keepFailed": "The project couldn't be saved. Your browser may be blocking storage.",
+      "projectName": "My first database"
+    },
+    "goals": {
+      "tables": "At least three tables",
+      "names": "Every table and column has a name of its own",
+      "keys": "Every table has a primary key",
+      "columns": "Every table has at least one column besides its key",
+      "relationships": "At least two relationships",
+      "noProblems": "Nothing needs attention"
+    },
+    "lessons": {
+      "databases": {
+        "title": "What is a database?",
+        "summary": "Why lists stop working, and what a database does better."
+      },
+      "tables": {
+        "title": "Tables, rows and columns",
+        "summary": "The three words you need for everything else."
+      },
+      "first-table": {
+        "title": "Your first table",
+        "summary": "Create a table and decide what it remembers."
+      },
+      "data-types": {
+        "title": "Data types",
+        "summary": "Tell the database what kind of value belongs in each column."
+      },
+      "primary-keys": {
+        "title": "Primary keys",
+        "summary": "Tell two rows apart, even when they look the same."
+      },
+      "foreign-keys": {
+        "title": "Foreign keys",
+        "summary": "Connect tables so that rows can refer to each other."
+      },
+      "relationships": {
+        "title": "Three kinds of relationship",
+        "summary": "One to one, one to many, and many to many."
+      },
+      "sql": {
+        "title": "From diagram to SQL",
+        "summary": "See how your design becomes instructions for a database."
+      },
+      "constraints": {
+        "title": "Constraints and indexes",
+        "summary": "Keep bad data out and find rows quickly."
+      },
+      "project": {
+        "title": "Build a real project",
+        "summary": "Design a small database on your own, then keep it."
+      }
+    },
+    "readings": {
+      "whatIsDatabase": {
+        "title": "A place for information that belongs together",
+        "body": "A database stores information so that it stays correct and easy to find. Shops, banks and games all use one. The diagram shows a small library with members, books and loans."
+      },
+      "oneList": {
+        "title": "Why not one long list?",
+        "body": "In one list, the same details are written again and again. If Ada changes her email address, every copy must change too. A database writes each fact once and connects the pieces."
+      },
+      "rowsAndColumns": {
+        "title": "A table is a grid",
+        "body": "Each row is one thing, here one user. Each column is one detail that all users have. Where they meet is a single value. Choose a part to see it."
+      },
+      "oneKindOfThing": {
+        "title": "One table, one kind of thing",
+        "body": "To plan a table, ask what you want to keep track of. A bookshop might have books, customers and orders. Each of those gets its own table. You'll now make one for books."
+      },
+      "whyTypes": {
+        "title": "Every column has a type",
+        "body": "The type says what kind of value fits. It keeps words out of a price column, and lets the database add numbers and sort dates correctly. Choose a type to see examples."
+      },
+      "sameName": {
+        "title": "Which Deniz is it?",
+        "body": "Two members can share a name, and even join on the same day. A primary key gives each row a value of its own, so there is never any doubt."
+      },
+      "linkedRows": {
+        "title": "Pointing at another row",
+        "body": "An order doesn't repeat the customer's details. It only stores the customer's key in <c>customer_id</c>. That column is a foreign key. Choose a customer to see their orders."
+      },
+      "threeKinds": {
+        "title": "How many on each side?",
+        "body": "Relationships differ in how many rows can be connected. Ask the question in both directions: how many posts can a user have, and how many users can a post have?"
+      },
+      "whatIsSql": {
+        "title": "SQL is how you talk to a database",
+        "body": "Databases don't understand diagrams. They understand SQL, a language of short commands. SchemaPilot writes it for you. Choose a line to see what it means."
+      },
+      "rulesForData": {
+        "title": "Rules that never sleep",
+        "body": "A constraint is a rule that the database checks every time something is saved. If the data breaks the rule, it is refused. In this table, <c>email</c> has no rules yet."
+      },
+      "fasterSearch": {
+        "title": "Finding one row among many",
+        "body": "Without help, the database reads every row to find a last name. An index is a sorted list that points to the right place, like the index of a book. Try both searches."
+      },
+      "planProject": {
+        "title": "Now it's your design",
+        "body": "Pick something you know: a gym, a recipe collection, a football league. List the kinds of things in it. Those are your tables. Then ask how they are connected."
+      }
+    },
+    "tasks": {
+      "openBooks": {
+        "title": "Open the books table",
+        "body": "This is the real editor, and nothing here can break. Select the table named <c>books</c> (books in the library).",
+        "hint": "Click <c>books</c> in the diagram, or in the list of tables.",
+        "done": "The inspector now shows what the library remembers about each book."
+      },
+      "openUsers": {
+        "title": "Look inside a table",
+        "body": "Select <c>users</c> (people with an account). The diagram shows its columns, not its rows, because you are designing the shape of the data.",
+        "hint": "Click <c>users</c> in the diagram, or in the list of tables.",
+        "done": "Each line in the inspector is one column."
+      },
+      "addCity": {
+        "title": "Remember one more detail",
+        "body": "We also want to know where users live. Add a column and name it <c>city</c>.",
+        "hint": "With <c>users</c> selected, choose “Add column” and type a name.",
+        "done": "Every user now has a place for a city."
+      },
+      "createTable": {
+        "title": "Create a table",
+        "body": "Add your first table.",
+        "hint": "Choose “Add table”.",
+        "done": "It already has an <c>id</c> column. You'll learn what that is for in a later lesson."
+      },
+      "nameTable": {
+        "title": "Give it a name",
+        "body": "A good name says what each row is. Name your table <c>books</c>. Many people use lowercase words and underscores, because those work the same in every database.",
+        "hint": "Select the table, then change “Table name” in the inspector.",
+        "done": "Anyone who sees the diagram now knows what is inside."
+      },
+      "addDetails": {
+        "title": "Decide what to remember",
+        "body": "What do you want to know about each book? Add two columns, for example <c>title</c> and <c>author</c>.",
+        "hint": "Choose “Add column” twice, and give each column a name.",
+        "done": "You have designed your first table."
+      },
+      "wholeNumber": {
+        "title": "A whole number",
+        "body": "<c>pages</c> (number of pages) is stored as text. Give it a type for whole numbers.",
+        "hint": "In the row for <c>pages</c>, change the type to <c>INTEGER</c>.",
+        "done": "Now 90 sorts before 100. As text, it would come after."
+      },
+      "exactNumber": {
+        "title": "A price",
+        "body": "Money needs decimal places and must be exact. Choose the right type for <c>price</c>.",
+        "hint": "Change the type of <c>price</c> to <c>DECIMAL</c>.",
+        "done": "<c>DECIMAL</c> never rounds your cents away."
+      },
+      "yesOrNo": {
+        "title": "Yes or no",
+        "body": "A book is in stock, or it isn't. Which type has only two values?",
+        "hint": "Change the type of <c>in_stock</c> to <c>BOOLEAN</c>.",
+        "done": "No more guessing between “yes”, “Y” and “true”."
+      },
+      "calendarDate": {
+        "title": "A day",
+        "body": "<c>published_on</c> is the day the book came out. The time of day doesn't matter.",
+        "hint": "Change the type of <c>published_on</c> to <c>DATE</c>.",
+        "done": "The database can now find every book from last year."
+      },
+      "chooseKey": {
+        "title": "Choose the key",
+        "body": "This table has no primary key yet. Which column will never repeat? Make <c>member_id</c> (membership number) the key.",
+        "hint": "Choose the key icon to the left of <c>member_id</c>.",
+        "done": "Every member can now be told apart."
+      },
+      "numberRows": {
+        "title": "Let the database count",
+        "body": "Choosing a new number for each member would be tiring. Turn on automatic numbering for <c>member_id</c>.",
+        "hint": "Open the settings of <c>member_id</c> with the arrow on the right, then check “Number rows automatically”.",
+        "done": "New members get the next number without anyone thinking about it."
+      },
+      "connectOrders": {
+        "title": "Connect orders to customers",
+        "body": "One customer can place many orders. Create that relationship between <c>customers</c> and <c>orders</c>.",
+        "hint": "Choose “Add relationship”. The first table is <c>customers</c>, the second is <c>orders</c>, and the type is one to many.",
+        "done": "<c>orders</c> now has a <c>customer_id</c> column. The database refuses customers that don't exist."
+      },
+      "chooseDeletion": {
+        "title": "What if a customer is deleted?",
+        "body": "By default, the database refuses to delete a customer who has orders. Suppose we want those orders deleted too.",
+        "hint": "Select the line between the tables. Under “When a row in customers is deleted”, choose to apply the same change.",
+        "done": "This is called <c>CASCADE</c>. It is powerful, so use it with care."
+      },
+      "oneToOne": {
+        "title": "One to one",
+        "body": "Each user has one profile, and each profile belongs to one user. Connect <c>users</c> to <c>profiles</c>.",
+        "hint": "Choose “Add relationship”, then <c>users</c>, <c>profiles</c> and “One to one”.",
+        "done": "The foreign key is also unique, so no user can have a second profile."
+      },
+      "oneToMany": {
+        "title": "One to many",
+        "body": "A user writes many posts, but each post has one author. Connect <c>users</c> to <c>posts</c>.",
+        "hint": "Choose “Add relationship”, then <c>users</c>, <c>posts</c> and “One to many”.",
+        "done": "This is the most common kind. The end that splits into three lines is the “many” side."
+      },
+      "manyToMany": {
+        "title": "Many to many",
+        "body": "A post can have many tags, and a tag can be on many posts. Connect <c>posts</c> to <c>tags</c> and watch what happens.",
+        "hint": "Choose “Add relationship”, then <c>posts</c>, <c>tags</c> and “Many to many”.",
+        "done": "A new table appeared. Each of its rows links one post to one tag. It is called a junction table."
+      },
+      "watchSql": {
+        "title": "Change the design, change the SQL",
+        "body": "Add a column to <c>customers</c>, such as <c>email</c>, and keep an eye on the SQL.",
+        "hint": "Choose “Add column” in the inspector and type a name.",
+        "done": "The SQL always matches your diagram. You never edit both."
+      },
+      "switchDatabase": {
+        "title": "Every database has an accent",
+        "body": "PostgreSQL, MySQL and SQLite speak slightly different SQL. Choose another database and compare the line for <c>id</c>.",
+        "hint": "Use the list at the top of the SQL panel.",
+        "done": "The design stayed the same. Only the words changed."
+      },
+      "requireEmail": {
+        "title": "Make a value required",
+        "body": "A member without an email address can't be contacted. Make sure that <c>email</c> can't be empty.",
+        "hint": "Open the settings of <c>email</c> with the arrow on the right, then clear “Can be empty (NULL)”.",
+        "done": "In SQL this rule is written <c>NOT NULL</c>."
+      },
+      "uniqueEmail": {
+        "title": "Prevent duplicates",
+        "body": "Two members shouldn't share an account. Make every <c>email</c> different.",
+        "hint": "In the settings of <c>email</c>, check “Every value must be different (UNIQUE)”.",
+        "done": "A second member with the same address is now refused."
+      },
+      "addIndex": {
+        "title": "Add an index",
+        "body": "The front desk searches by last name all day. Add an index on <c>last_name</c>.",
+        "hint": "Find “Indexes” below the columns and choose the plus button. Then check that the index uses <c>last_name</c>.",
+        "done": "Searches by last name now go straight to the right rows."
+      },
+      "buildProject": {
+        "title": "Build it",
+        "body": "Design your database. The list below checks itself off as you work, and you can take as long as you like.",
+        "hint": "Start with the tables, then their columns, and connect them last. For a gym, try <c>members</c>, <c>classes</c> and <c>bookings</c>.",
+        "done": "That is a complete database design."
+      }
+    },
+    "questions": {
+      "whyDatabase": {
+        "prompt": "What does a database do better than one long list?",
+        "a": "It looks nicer",
+        "b": "It stores each fact once",
+        "c": "It needs no planning",
+        "explanation": "When each fact is stored once, there are no old copies to forget."
+      },
+      "whatIsRow": {
+        "prompt": "In a users table, what is one row?",
+        "a": "One user",
+        "b": "All email addresses",
+        "c": "The name of the table",
+        "explanation": "A row is one thing. All email addresses together are a column."
+      },
+      "whichTable": {
+        "prompt": "You run a cinema. Which of these deserves its own table?",
+        "a": "The length of a film",
+        "b": "The color of the seats",
+        "c": "Films",
+        "explanation": "Films are a kind of thing with many details. Their length is one of those details, so it is a column."
+      },
+      "phoneType": {
+        "prompt": "Which type suits a phone number?",
+        "a": "INTEGER",
+        "b": "VARCHAR",
+        "c": "DECIMAL",
+        "explanation": "You never add phone numbers together, and a number type would lose the leading 0 or the plus sign."
+      },
+      "goodKey": {
+        "prompt": "Which makes the best primary key?",
+        "a": "A full name",
+        "b": "A birthday",
+        "c": "A number given by the database",
+        "explanation": "Names and birthdays repeat. A number that exists only to identify the row never does."
+      },
+      "whereKey": {
+        "prompt": "One customer has many orders. Which table holds the foreign key?",
+        "a": "customers",
+        "b": "orders",
+        "c": "Both",
+        "explanation": "Each order has exactly one customer, so there is room for one key. A customer would need a whole list."
+      },
+      "studentsCourses": {
+        "prompt": "Students take several courses, and courses have several students. What is this?",
+        "a": "One to one",
+        "b": "One to many",
+        "c": "Many to many",
+        "explanation": "Both sides can have several, so a junction table such as enrollments connects them."
+      },
+      "createTable": {
+        "prompt": "What does CREATE TABLE do?",
+        "a": "It makes a new, empty table",
+        "b": "It draws a diagram",
+        "c": "It adds a row",
+        "explanation": "It creates the shape. Rows are added later with INSERT."
+      },
+      "whenIndex": {
+        "prompt": "When is an index worth adding?",
+        "a": "When you often search by that column",
+        "b": "On every column, to be safe",
+        "c": "Only when a table is empty",
+        "explanation": "An index speeds up searching but must be updated with every change. Add one where you search often."
+      }
+    },
+    "visuals": {
+      "anatomy": {
+        "label": "Part of the table",
+        "row": "Row",
+        "column": "Column",
+        "value": "Value"
+      },
+      "oneList": {
+        "label": "How to store it",
+        "list": "One list",
+        "database": "Database",
+        "listNote": "Ada's email address is written three times.",
+        "databaseNote": "Each member is written once, and loans refer to them by number."
+      },
+      "types": {
+        "label": "Data type",
+        "examples": "Examples"
+      },
+      "sameName": {
+        "add": "Give each row a key",
+        "remove": "Remove the key"
+      },
+      "linkedRows": {
+        "label": "Customer",
+        "note": "{count, plural, =0 {{name} has no orders} one {{name} has # order} other {{name} has # orders}}"
+      },
+      "cardinality": {
+        "label": "Kind of relationship",
+        "oneToOne": "A user has one profile, and a profile has one user.",
+        "oneToMany": "A user has many posts, but a post has one user.",
+        "manyToMany": "A post has many tags, and a tag has many posts."
+      },
+      "sqlLines": {
+        "label": "Lines of SQL",
+        "create": "Make a table named customers. Its columns are listed inside the parentheses.",
+        "id": "A number that identifies each row. PRIMARY KEY makes it the key.",
+        "name": "Text of up to 255 characters. NOT NULL means that it can't be empty.",
+        "end": "The list of columns ends here. The semicolon finishes the command."
+      },
+      "index": {
+        "scan": "Search without an index",
+        "lookup": "Search with an index",
+        "start": "Find the member named Yilmaz.",
+        "result": "{count, plural, one {Found after reading # row.} other {Found after reading # rows.}}"
+      }
+    },
+    "skip": "Skip"
+  },
+  "inspection": {
+    "summary": "{errors, plural, =0 {No errors} one {# error} other {# errors}}, {advice, plural, =0 {no advice} one {# piece of advice} other {# pieces of advice}}",
+    "note": "Errors stop SQL for {dialect} from being generated. Warnings and suggestions are optional, so weigh them against what you are building.",
+    "empty": {
+      "title": "Nothing to check yet",
+      "description": "Add a table and your design is checked here."
+    },
+    "clean": {
+      "title": "No problems found",
+      "description": "Your design passes every check."
+    },
+    "severity": {
+      "error": "Error",
+      "warning": "Warning",
+      "suggestion": "Suggestion"
+    },
+    "correction": "What to do:",
+    "fix": "Fix",
+    "fixAll": "{count, plural, other {Fix all #}}",
+    "fixLabel": "Fix {place}",
+    "codes": {
+      "primaryKeyMissing": {
+        "title": "No primary key",
+        "why": "Without one, two rows can be identical and other tables can't refer to a row.",
+        "fix": "Add a key, usually a number that the database assigns."
+      },
+      "relationshipMissing": {
+        "title": "Looks like a reference, but isn't one",
+        "why": "The name points to another table, but nothing stops a value that doesn't exist there.",
+        "fix": "Connect the column to that table."
+      },
+      "moneyIsApproximate": {
+        "title": "Money stored as an approximate number",
+        "why": "REAL and DOUBLE round, so sums can be off by a cent.",
+        "fix": "Use DECIMAL, which is exact."
+      },
+      "codeStoredAsNumber": {
+        "title": "Phone or postal code stored as a number",
+        "why": "Numbers lose the leading 0 and can't hold a plus sign or spaces.",
+        "fix": "Use VARCHAR."
+      },
+      "dateStoredAsText": {
+        "title": "Date stored as text",
+        "why": "Text dates sort incorrectly, and impossible dates are accepted.",
+        "fix": "Use DATE, or TIMESTAMP if the time matters."
+      },
+      "numberStoredAsText": {
+        "title": "Number stored as text",
+        "why": "The database can't add text, and 100 sorts before 90.",
+        "fix": "Use a number type, unless the values can contain letters."
+      },
+      "flagStoredAsText": {
+        "title": "Yes or no stored as text",
+        "why": "Text allows “yes”, “Y” and “true” side by side.",
+        "fix": "Use BOOLEAN, unless there are more than two answers."
+      },
+      "foreignKeyWithoutIndex": {
+        "title": "Relationship without an index",
+        "why": "Finding related rows, or deleting the row they refer to, reads the whole table. This matters once the table is large. MySQL adds this index by itself.",
+        "fix": "Add an index if the table will grow."
+      },
+      "indexRedundant": {
+        "title": "Index that adds nothing",
+        "why": "Another index or key begins with the same columns, so this one only slows down saving.",
+        "fix": "Remove it."
+      },
+      "columnsRepeated": {
+        "title": "Numbered columns",
+        "why": "Columns such as phone1 and phone2 set a fixed limit and make searching harder.",
+        "fix": "If there can be more, move them to a table of their own. Address lines are fine as they are."
+      },
+      "listInColumn": {
+        "title": "Several values in one column",
+        "why": "A list inside text can't be checked or connected to other tables.",
+        "fix": "Use a relationship instead, often many to many."
+      },
+      "detailCopied": {
+        "title": "Detail that the related table already has",
+        "why": "The same fact is stored twice, so one copy can become outdated.",
+        "fix": "Remove the copy, unless it must keep the value from that moment, as on an invoice."
+      },
+      "tableNameMissing": {
+        "title": "Table without a name",
+        "why": "SQL refers to every table by its name.",
+        "fix": "Give the table a name."
+      },
+      "tableNameTooLong": {
+        "title": "Table name too long",
+        "why": "Databases allow up to 63 bytes. Letters such as ş take two.",
+        "fix": "Shorten the name."
+      },
+      "tableNameDuplicate": {
+        "title": "Tables with the same name",
+        "why": "Two tables can't share a name. Upper and lower case don't count as a difference.",
+        "fix": "Rename one of them."
+      },
+      "tableNameInvalid": {
+        "title": "Table name with a forbidden character",
+        "why": "Invisible control characters can't be used in names.",
+        "fix": "Type the name again."
+      },
+      "tableWithoutColumns": {
+        "title": "Table without columns",
+        "why": "A table needs somewhere to store its data.",
+        "fix": "Add at least one column."
+      },
+      "columnNameMissing": {
+        "title": "Column without a name",
+        "why": "SQL refers to every column by its name.",
+        "fix": "Give the column a name."
+      },
+      "columnNameTooLong": {
+        "title": "Column name too long",
+        "why": "Databases allow up to 63 bytes. Letters such as ş take two.",
+        "fix": "Shorten the name."
+      },
+      "columnNameDuplicate": {
+        "title": "Columns with the same name",
+        "why": "The database couldn't tell them apart. Upper and lower case don't count as a difference.",
+        "fix": "Rename or delete one of them."
+      },
+      "columnNameInvalid": {
+        "title": "Column name with a forbidden character",
+        "why": "Invisible control characters can't be used in names.",
+        "fix": "Type the name again."
+      },
+      "enumWithoutValues": {
+        "title": "ENUM without allowed values",
+        "why": "With an empty list, no value would be accepted.",
+        "fix": "Add at least one allowed value."
+      },
+      "enumValueInvalid": {
+        "title": "ENUM value that can't be used",
+        "why": "Values can't be empty or longer than 63 bytes.",
+        "fix": "Correct or remove the value."
+      },
+      "enumValueDuplicate": {
+        "title": "ENUM value listed twice",
+        "why": "Every allowed value must be different.",
+        "fix": "Remove the repeated value."
+      },
+      "nativeTypeInvalid": {
+        "title": "Exact type that isn't valid",
+        "why": "The text is not a type name, so the SQL would fail.",
+        "fix": "Correct the exact type, or clear it."
+      },
+      "defaultInvalid": {
+        "title": "Default value of the wrong type",
+        "why": "The column couldn't store its own default value.",
+        "fix": "Change the default value or the type."
+      },
+      "defaultExpressionInvalid": {
+        "title": "Incomplete default expression",
+        "why": "The expression is empty, unfinished, or more than one expression.",
+        "fix": "Write one complete SQL expression."
+      },
+      "checkInvalid": {
+        "title": "Incomplete rule",
+        "why": "The rule is empty, unfinished, or more than one expression.",
+        "fix": "Write one complete condition, such as price >= 0."
+      },
+      "foreignKeyTargetNotUnique": {
+        "title": "Relationship to columns that can repeat",
+        "why": "A reference must lead to exactly one row, so its target must be a primary key or unique.",
+        "fix": "Make the target columns unique again, or delete the relationship."
+      },
+      "foreignKeyTypeMismatch": {
+        "title": "Relationship between different types",
+        "why": "Both columns must have the same type to be compared.",
+        "fix": "Delete the relationship and create it again."
+      },
+      "setNullOnRequiredColumn": {
+        "title": "Relationship that empties a required column",
+        "why": "The column can't be empty, so the database couldn't carry out this action.",
+        "fix": "Allow empty values, or choose another action."
+      },
+      "sqliteTableNameReserved": {
+        "title": "Table name reserved by SQLite",
+        "why": "SQLite keeps names that start with sqlite_ for itself.",
+        "fix": "Choose another name."
+      },
+      "postgresqlColumnNameReserved": {
+        "title": "Column name reserved by PostgreSQL",
+        "why": "PostgreSQL adds hidden columns with this name to every table.",
+        "fix": "Choose another name."
+      },
+      "mysqlTableNameUnsupported": {
+        "title": "Table name that MySQL can't use",
+        "why": "MySQL doesn't allow emoji in names, or a space at the end.",
+        "fix": "Remove those characters."
+      },
+      "mysqlColumnNameUnsupported": {
+        "title": "Column name that MySQL can't use",
+        "why": "MySQL doesn't allow emoji in names, or a space at the end.",
+        "fix": "Remove those characters."
+      },
+      "mysqlKeyNeedsLength": {
+        "title": "Key on a column without a fixed length",
+        "why": "MySQL can only use columns of limited length in keys and indexes.",
+        "fix": "Use VARCHAR instead."
+      },
+      "mysqlKeyTooLong": {
+        "title": "Key too long for MySQL",
+        "why": "A key or index can cover up to 768 characters in total.",
+        "fix": "Shorten the columns, or use fewer of them."
+      },
+      "mysqlRowTooLarge": {
+        "title": "Row too large for MySQL",
+        "why": "All columns of a row together may take up to 65,535 bytes.",
+        "fix": "Shorten the columns, or use TEXT."
+      },
+      "mysqlCheckOnForeignKey": {
+        "title": "Rule on a column that a relationship changes",
+        "why": "MySQL doesn't allow a rule there, because the relationship could break it.",
+        "fix": "Remove the rule, or choose an action that refuses the change."
+      },
+      "mysqlDescriptionTooLong": {
+        "title": "Description too long for MySQL",
+        "why": "The limit is 1,024 characters for columns and 2,048 for tables.",
+        "fix": "Shorten the description."
+      }
+    }
+  },
+  "assistant": {
+    "open": "Describe a database",
+    "title": "Describe a database",
+    "description": "Say in your own words what you want to keep track of. You review the suggested tables before anything changes.",
+    "label": "What is the database for?",
+    "placeholder": "An online store with customers, products, categories, orders, order items and payments.",
+    "privacy": "Your description is sent to the AI provider that this site uses. Your design is not.",
+    "submit": "Suggest a design",
+    "waiting": "Designing your database. This can take a minute or two.",
+    "cancel": "Cancel",
+    "reviewTitle": "Review the suggestion",
+    "reviewHint": "Suggestions can contain mistakes. The new tables are added next to your own, which don't change.",
+    "decisions": "Why it looks like this",
+    "changeDescription": "Change the description",
+    "apply": "Add to my design",
+    "errors": {
+      "unavailable": "The assistant can't be reached right now. Everything else still works.",
+      "busy": "The assistant has reached its limit. Try again later.",
+      "declined": "The assistant declined this description. Try wording it differently.",
+      "failed": "No usable suggestion came back. Try again, or describe a smaller part."
+    }
+  },
+  "design": {
+    "newTables": "{count, plural, one {# new table} other {# new tables}}",
+    "linkingTable": "Links two tables, many to many"
+  },
+  "import": {
+    "title": "Import a design",
+    "description": "Bring in tables from an SQL script or a SchemaPilot project file. Nothing in the file is run.",
+    "chooseFile": "Choose a file",
+    "fileHint": "SQL or JSON, up to 10 MB. You can also drop it here.",
+    "pasteLabel": "Or paste SQL",
+    "continue": "Continue",
+    "errors": {
+      "empty": "There is nothing in this file.",
+      "notProject": "This isn't a SchemaPilot project file, or it is damaged.",
+      "tooLarge": "This file is larger than 10 MB. Export only the structure, without the data, and try again.",
+      "unreadable": "This file couldn't be read. Try choosing it again."
+    },
+    "reviewTitle": "Review the import",
+    "projectHint": "These tables will be saved as a new project.",
+    "designHint": "The new tables are added next to your own, which don't change. You can undo this.",
+    "dialect": "Written for",
+    "dialectGuessed": "Recognized from the SQL. Change it if it's wrong.",
+    "dialectUnclear": "The SQL doesn't show which database it is for. Check that this is right.",
+    "noTables": "No tables could be read. Check the database above and the notes below.",
+    "problems": "{count, plural, one {# problem needs fixing after the import. It is marked in the editor.} other {# problems need fixing after the import. They are marked in the editor.}}",
+    "notImported": "What isn't imported as written",
+    "complete": "Everything in the file will be imported.",
+    "back": "Back",
+    "createProject": "Create project",
+    "addToDesign": "Add to my design"
+  },
+  "importReports": {
+    "syntax": "Couldn't be read. Check the SQL near:",
+    "statementSkipped": "Statements that don't describe tables",
+    "detailSkipped": "Details that a design can't hold",
+    "typeReplaced": "Types replaced by TEXT",
+    "foreignKeyTypeChanged": "Columns that get the type of the column they refer to",
+    "nameReplaced": "Names replaced by standard ones",
+    "tableUnknown": "Tables that aren't in the SQL",
+    "columnUnknown": "Columns that don't exist or don't match",
+    "tableRepeated": "Tables defined more than once. The first one is used",
+    "line": "line {line}",
+    "tables": "in {count} tables"
+  },
+  "sqlEdit": {
+    "title": "Edit as SQL",
+    "description": "Change the {dialect} script. You review the differences before your design changes.",
+    "label": "SQL to edit",
+    "review": "Review changes",
+    "noChanges": "Your design already matches this SQL.",
+    "reviewTitle": "Review the changes",
+    "reviewHint": "Your design changes only when you apply this. You can undo it.",
+    "notKept": "What a design can't keep",
+    "back": "Back to the SQL",
+    "apply": "Apply changes",
+    "discardQuestion": "Discard your edits?",
+    "keepEditing": "Keep editing",
+    "discard": "Discard",
+    "changes": {
+      "tableAdded": "New table {table}",
+      "tableRemoved": "Table {table} is removed",
+      "tableRenamed": "Table {from} is renamed to {table}",
+      "tableChanged": "Table {table}: {aspects}",
+      "columnAdded": "New column {table}.{column}",
+      "columnRemoved": "Column {table}.{column} is removed",
+      "columnRenamed": "Column {table}.{from} is renamed to {column}",
+      "columnChanged": "Column {table}.{column}: {aspects}"
+    },
+    "columnAspects": {
+      "type": "type",
+      "nullable": "NULL setting",
+      "default": "default value",
+      "autoIncrement": "automatic numbering",
+      "description": "description"
+    },
+    "tableAspects": {
+      "description": "description",
+      "columnOrder": "column order",
+      "primaryKey": "primary key",
+      "uniques": "unique rules",
+      "indexes": "indexes",
+      "foreignKeys": "relationships",
+      "checks": "CHECK rules"
+    }
+  }
+}

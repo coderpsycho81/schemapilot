@@ -1,0 +1,35 @@
+{
+  "name": "schemapilot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Visual database design and learning platform",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @schemapilot/web dev",
+    "build": "pnpm -r build",
+    "start": "pnpm --filter @schemapilot/web start",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "pnpm -r typecheck && tsc --noEmit -p tests/tsconfig.json",
+    "test": "pnpm -r test",
+    "test:e2e": "playwright test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "unused": "knip"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "knip": "^6.56.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "typescript": "~6.0.3"
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "summary": "An online store with customers, products and orders.",
+  "tables": [
+    {
+      "name": "customers",
+      "description": "People who buy",
+      "columns": [
+        {
+          "name": "full_name",
+          "type": "varchar",
+          "length": 200,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": false,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "email",
+          "type": "varchar",
+          "length": 320,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": false,
+          "unique": true,
+          "description": ""
+        },
+        {
+          "name": "country_code",
+          "type": "char",
+          "length": 2,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": false,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "birth_date",
+          "type": "date",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": true,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "public_id",
+          "type": "uuid",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": false,
+          "unique": true,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "name": "products",
+      "description": "",
+      "columns": [
+        {
+          "name": "name",
+          "type": "varchar",
+          "length": 200,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": false,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "details",
+          "type": "text",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": true,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "price",
+          "type": "decimal",
+          "length": null,
+          "precision": 10,
+          "scale": 2,
+          "values": null,
+          "nullable": false,
+          "unique": false,
+          "description": "The current price"
+        },
+        {
+          "name": "stock",
+          "type": "integer",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": false,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "weight",
+          "type": "real",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": true,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "rating",
+          "type": "double",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": true,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": false,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "photo",
+          "type": "binary",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": true,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "attributes",
+          "type": "json",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": true,
+          "unique": false,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "name": "orders",
+      "description": "",
+      "columns": [
+        {
+          "name": "status",
+          "type": "enum",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": ["pending", "paid", "shipped"],
+          "nullable": false,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "placed_at",
+          "type": "timestamptz",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": false,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "ship_on",
+          "type": "timestamp",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": true,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "deliver_after",
+          "type": "time",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": true,
+          "unique": false,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "name": "order_items",
+      "description": "The products in each order",
+      "columns": [
+        {
+          "name": "quantity",
+          "type": "smallint",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": false,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "unit_price",
+          "type": "decimal",
+          "length": null,
+          "precision": 10,
+          "scale": 2,
+          "values": null,
+          "nullable": false,
+          "unique": false,
+          "description": ""
+        },
+        {
+          "name": "barcode",
+          "type": "bigint",
+          "length": null,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": true,
+          "unique": false,
+          "description": ""
+        }
+      ]
+    },
+    {
+      "name": "categories",
+      "description": "",
+      "columns": [
+        {
+          "name": "name",
+          "type": "varchar",
+          "length": 100,
+          "precision": null,
+          "scale": null,
+          "values": null,
+          "nullable": false,
+          "unique": true,
+          "description": ""
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "parent": "customers",
+      "child": "orders",
+      "cardinality": "oneToMany"
+    },
+    {
+      "parent": "orders",
+      "child": "order_items",
+      "cardinality": "oneToMany"
+    },
+    {
+      "parent": "products",
+      "child": "order_items",
+      "cardinality": "oneToMany"
+    },
+    {
+      "parent": "products",
+      "child": "categories",
+      "cardinality": "manyToMany"
+    }
+  ],
+  "decisions": [
+    "Each order item keeps the price at the time of sale, so later price changes do not alter old orders.",
+    "A product can belong to several categories."
+  ]
+}
