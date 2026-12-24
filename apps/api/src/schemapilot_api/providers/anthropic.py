@@ -13,9 +13,7 @@ OVERLOADED_STATUS = 529
 class AnthropicProvider:
     def __init__(self, model: str, client: anthropic.AsyncAnthropic | None = None) -> None:
         self._model = model
-        self._client = client or anthropic.AsyncAnthropic(
-            timeout=TIMEOUT_IN_SECONDS, max_retries=1
-        )
+        self._client = client or anthropic.AsyncAnthropic(timeout=TIMEOUT_IN_SECONDS, max_retries=1)
 
     async def propose(self, description: str, language: Language) -> SchemaProposal:
         try:

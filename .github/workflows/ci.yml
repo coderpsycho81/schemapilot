@@ -64,8 +64,11 @@ jobs:
       - run: uv sync
       - run: uv run ruff check
       - run: uv run ruff format --check
+        if: ${{ !cancelled() }}
       - run: uv run mypy
+        if: ${{ !cancelled() }}
       - run: uv run pytest
+        if: ${{ !cancelled() }}
 
   e2e:
     runs-on: ubuntu-latest
